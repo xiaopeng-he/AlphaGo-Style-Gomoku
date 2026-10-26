@@ -1,0 +1,5013 @@
+{
+  "seconds_per_move": 0.5,
+  "seed": 217,
+  "rules": "freestyle, >=5 wins",
+  "baseline": "original engine, deadline wrapper, last completed iteration or original heat fallback",
+  "cache": "disabled for both",
+  "tactics": [
+    {
+      "name": "axis0-gap0-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.13499059999999985,
+        "depth": 2
+      },
+      "new": {
+        "depth": 5,
+        "nodes": 3178,
+        "tt_hits": 14,
+        "elapsed": 0.5002178000000002,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis0-gap0-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.13891070000000028,
+        "depth": 2
+      },
+      "new": {
+        "depth": 5,
+        "nodes": 3263,
+        "tt_hits": 14,
+        "elapsed": 0.500105,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis0-gap2-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.13626819999999995,
+        "depth": 2
+      },
+      "new": {
+        "depth": 3,
+        "nodes": 3235,
+        "tt_hits": 0,
+        "elapsed": 0.5001187000000002,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis0-gap2-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.12958429999999987,
+        "depth": 2
+      },
+      "new": {
+        "depth": 3,
+        "nodes": 3282,
+        "tt_hits": 0,
+        "elapsed": 0.5000523999999995,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis0-gap4-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.13502919999999996,
+        "depth": 2
+      },
+      "new": {
+        "depth": 5,
+        "nodes": 3209,
+        "tt_hits": 14,
+        "elapsed": 0.5001435000000001,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis0-gap4-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.13245050000000003,
+        "depth": 2
+      },
+      "new": {
+        "depth": 5,
+        "nodes": 3247,
+        "tt_hits": 14,
+        "elapsed": 0.5001688999999994,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis1-gap0-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.1320345999999999,
+        "depth": 2
+      },
+      "new": {
+        "depth": 5,
+        "nodes": 3273,
+        "tt_hits": 14,
+        "elapsed": 0.5002956000000003,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis1-gap0-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.1343135000000002,
+        "depth": 2
+      },
+      "new": {
+        "depth": 5,
+        "nodes": 3267,
+        "tt_hits": 14,
+        "elapsed": 0.5002874999999998,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis1-gap2-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.13507850000000055,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3292,
+        "tt_hits": 0,
+        "elapsed": 0.5000469000000001,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis1-gap2-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.13175239999999988,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3296,
+        "tt_hits": 0,
+        "elapsed": 0.5001872999999994,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis1-gap4-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.13065479999999852,
+        "depth": 2
+      },
+      "new": {
+        "depth": 5,
+        "nodes": 3277,
+        "tt_hits": 14,
+        "elapsed": 0.5001704999999994,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis1-gap4-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.13228360000000094,
+        "depth": 2
+      },
+      "new": {
+        "depth": 5,
+        "nodes": 3277,
+        "tt_hits": 14,
+        "elapsed": 0.5001210999999994,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis2-gap0-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.1419132999999988,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3168,
+        "tt_hits": 5,
+        "elapsed": 0.5001280999999995,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis2-gap0-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.15116079999999954,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3001,
+        "tt_hits": 5,
+        "elapsed": 0.5000698999999997,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis2-gap2-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.1445212999999992,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3050,
+        "tt_hits": 1,
+        "elapsed": 0.5000642000000006,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis2-gap2-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.14459219999999995,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3035,
+        "tt_hits": 1,
+        "elapsed": 0.5002405999999997,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis2-gap4-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.1489830000000012,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3105,
+        "tt_hits": 3,
+        "elapsed": 0.500157699999999,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis2-gap4-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.14685030000000054,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3102,
+        "tt_hits": 3,
+        "elapsed": 0.5001563999999998,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis3-gap0-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.14844700000000088,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3070,
+        "tt_hits": 5,
+        "elapsed": 0.5002085000000012,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis3-gap0-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.1485341000000009,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3077,
+        "tt_hits": 5,
+        "elapsed": 0.5000843999999987,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis3-gap2-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.1420514999999991,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3058,
+        "tt_hits": 1,
+        "elapsed": 0.5001882999999996,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis3-gap2-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.14651040000000037,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3026,
+        "tt_hits": 1,
+        "elapsed": 0.5001382999999997,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis3-gap4-color1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.1446624000000014,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3123,
+        "tt_hits": 2,
+        "elapsed": 0.5002265000000001,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "axis3-gap4-color-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.14500830000000065,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3002,
+        "tt_hits": 2,
+        "elapsed": 0.5001502999999978,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "defense-over-attack-0",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.1513814999999994,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3153,
+        "tt_hits": 1,
+        "elapsed": 0.5001484000000005,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    },
+    {
+      "name": "defense-over-attack-1",
+      "legacy_pass": true,
+      "new_pass": true,
+      "legacy": {
+        "elapsed": 0.14930100000000124,
+        "depth": 2
+      },
+      "new": {
+        "depth": 4,
+        "nodes": 3171,
+        "tt_hits": 1,
+        "elapsed": 0.5001142999999999,
+        "cancelled": false,
+        "cache_hit": false,
+        "target_depth": 10
+      }
+    }
+  ],
+  "games": [
+    {
+      "pair": 0,
+      "new_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ]
+      ],
+      "outcome": "win",
+      "winner": 1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            6,
+            6
+          ],
+          "elapsed": 0.13159969999999888,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            8
+          ],
+          "depth": 3,
+          "nodes": 3099,
+          "tt_hits": 0,
+          "elapsed": 0.500129900000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            6
+          ],
+          "elapsed": 0.13659089999999807,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            6
+          ],
+          "depth": 3,
+          "nodes": 3230,
+          "tt_hits": 2,
+          "elapsed": 0.5001733000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            8
+          ],
+          "elapsed": 0.5015371000000002,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            7
+          ],
+          "depth": 3,
+          "nodes": 3385,
+          "tt_hits": 0,
+          "elapsed": 0.5001727000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            7
+          ],
+          "elapsed": 0.5044100999999976,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            6
+          ],
+          "depth": 4,
+          "nodes": 3370,
+          "tt_hits": 37,
+          "elapsed": 0.5002013000000005,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            9
+          ],
+          "elapsed": 0.5021658000000002,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            7
+          ],
+          "depth": 2,
+          "nodes": 3472,
+          "tt_hits": 0,
+          "elapsed": 0.5001059999999988,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            9
+          ],
+          "elapsed": 0.5013295000000006,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            5
+          ],
+          "depth": 3,
+          "nodes": 3532,
+          "tt_hits": 0,
+          "elapsed": 0.500097499999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            4
+          ],
+          "elapsed": 0.13892150000000214,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            7
+          ],
+          "depth": 3,
+          "nodes": 3496,
+          "tt_hits": 0,
+          "elapsed": 0.5000853999999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            7
+          ],
+          "elapsed": 0.1467142999999993,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            10
+          ],
+          "depth": 3,
+          "nodes": 3634,
+          "tt_hits": 0,
+          "elapsed": 0.5001357000000013,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            5
+          ],
+          "elapsed": 0.5008105,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            4
+          ],
+          "depth": 3,
+          "nodes": 3704,
+          "tt_hits": 0,
+          "elapsed": 0.5000685999999988,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            5
+          ],
+          "elapsed": 0.5016952000000003,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            5
+          ],
+          "depth": 1,
+          "nodes": 3737,
+          "tt_hits": 0,
+          "elapsed": 0.5000781000000032,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            6
+          ],
+          "elapsed": 0.5077518999999988,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            4
+          ],
+          "depth": 3,
+          "nodes": 3428,
+          "tt_hits": 0,
+          "elapsed": 0.5001861999999981,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            11,
+            8
+          ],
+          "elapsed": 0.5022766000000018,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            9
+          ],
+          "depth": 3,
+          "nodes": 3239,
+          "tt_hits": 0,
+          "elapsed": 0.5001914999999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            8
+          ],
+          "elapsed": 0.5003846999999979,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            9
+          ],
+          "depth": 4,
+          "nodes": 3310,
+          "tt_hits": 2,
+          "elapsed": 0.5001728000000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            6
+          ],
+          "elapsed": 0.5092078999999998,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            5
+          ],
+          "depth": 4,
+          "nodes": 3195,
+          "tt_hits": 0,
+          "elapsed": 0.5001330999999993,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            9
+          ],
+          "elapsed": 0.5073986999999995,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            4
+          ],
+          "depth": 1,
+          "nodes": 70,
+          "tt_hits": 0,
+          "elapsed": 0.013970600000000388,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            11,
+            3
+          ],
+          "elapsed": 0.20212060000000065,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            4
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0026159999999997297,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            9
+          ],
+          "elapsed": 0.5125641000000023,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            4
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002438299999994342,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 0,
+      "new_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ]
+      ],
+      "outcome": "win",
+      "winner": -1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            6,
+            6
+          ],
+          "depth": 3,
+          "nodes": 2827,
+          "tt_hits": 6,
+          "elapsed": 0.5002218999999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            8
+          ],
+          "elapsed": 0.14541259999999312,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            6
+          ],
+          "depth": 3,
+          "nodes": 2807,
+          "tt_hits": 4,
+          "elapsed": 0.5001432999999977,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            6
+          ],
+          "elapsed": 0.5013213000000007,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            5
+          ],
+          "depth": 3,
+          "nodes": 2862,
+          "tt_hits": 1,
+          "elapsed": 0.5001083000000008,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            7
+          ],
+          "elapsed": 0.501343999999996,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            4
+          ],
+          "depth": 3,
+          "nodes": 2872,
+          "tt_hits": 0,
+          "elapsed": 0.5008997999999991,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            7
+          ],
+          "elapsed": 0.5032872999999967,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            7
+          ],
+          "depth": 2,
+          "nodes": 2547,
+          "tt_hits": 0,
+          "elapsed": 0.5001825000000011,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            9
+          ],
+          "elapsed": 0.5041674,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            5
+          ],
+          "depth": 3,
+          "nodes": 3379,
+          "tt_hits": 0,
+          "elapsed": 0.5002622999999957,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            3
+          ],
+          "elapsed": 0.15388430000000142,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            3
+          ],
+          "depth": 3,
+          "nodes": 2811,
+          "tt_hits": 0,
+          "elapsed": 0.5002349000000024,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            2
+          ],
+          "elapsed": 0.2267143000000047,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            6
+          ],
+          "depth": 2,
+          "nodes": 301,
+          "tt_hits": 0,
+          "elapsed": 0.05960410000000138,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            5
+          ],
+          "elapsed": 0.5047584,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            8
+          ],
+          "depth": 2,
+          "nodes": 2795,
+          "tt_hits": 0,
+          "elapsed": 0.5001638000000028,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            6
+          ],
+          "elapsed": 0.5031947999999957,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            8
+          ],
+          "depth": 4,
+          "nodes": 2135,
+          "tt_hits": 0,
+          "elapsed": 0.5002579000000011,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            8
+          ],
+          "elapsed": 0.5010600999999966,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            6
+          ],
+          "depth": 3,
+          "nodes": 2241,
+          "tt_hits": 0,
+          "elapsed": 0.5005370999999954,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            9
+          ],
+          "elapsed": 0.5067597999999975,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            10
+          ],
+          "depth": 3,
+          "nodes": 2283,
+          "tt_hits": 0,
+          "elapsed": 0.5002649999999988,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            9
+          ],
+          "elapsed": 0.5038179999999954,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            9
+          ],
+          "depth": 1,
+          "nodes": 2971,
+          "tt_hits": 0,
+          "elapsed": 0.5001855000000006,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            10
+          ],
+          "elapsed": 0.502054600000001,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            11
+          ],
+          "depth": 3,
+          "nodes": 2629,
+          "tt_hits": 0,
+          "elapsed": 0.35835009999999556,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            10
+          ],
+          "elapsed": 0.5011194000000003,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            11,
+            11
+          ],
+          "depth": 3,
+          "nodes": 4010,
+          "tt_hits": 0,
+          "elapsed": 0.5000774999999962,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            8
+          ],
+          "elapsed": 0.5068488000000002,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            10
+          ],
+          "depth": 2,
+          "nodes": 2558,
+          "tt_hits": 0,
+          "elapsed": 0.31069800000000214,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            9
+          ],
+          "elapsed": 0.5065691000000001,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            11,
+            9
+          ],
+          "depth": 2,
+          "nodes": 2054,
+          "tt_hits": 0,
+          "elapsed": 0.24037669999999878,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            10
+          ],
+          "elapsed": 0.5100784999999988,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            7
+          ],
+          "depth": 2,
+          "nodes": 4140,
+          "tt_hits": 0,
+          "elapsed": 0.500183799999995,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            6
+          ],
+          "elapsed": 0.5037160999999983,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            5
+          ],
+          "depth": 3,
+          "nodes": 4129,
+          "tt_hits": 0,
+          "elapsed": 0.5002744999999962,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            11
+          ],
+          "elapsed": 0.5091354999999993,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            12
+          ],
+          "depth": 2,
+          "nodes": 303,
+          "tt_hits": 0,
+          "elapsed": 0.0388530999999972,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            11,
+            10
+          ],
+          "elapsed": 0.503795199999999,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            7
+          ],
+          "depth": 1,
+          "nodes": 79,
+          "tt_hits": 0,
+          "elapsed": 0.011393300000001716,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            11
+          ],
+          "elapsed": 0.5015400000000056,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            13,
+            12
+          ],
+          "depth": 1,
+          "nodes": 29,
+          "tt_hits": 0,
+          "elapsed": 0.005894600000004857,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            10
+          ],
+          "elapsed": 0.5019892999999982,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            5
+          ],
+          "depth": 1,
+          "nodes": 72,
+          "tt_hits": 0,
+          "elapsed": 0.012188000000001864,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            5
+          ],
+          "elapsed": 0.18026709999999468,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            4
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0021545000000031678,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            8
+          ],
+          "elapsed": 0.5066297999999989,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            3
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0023607999999981644,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "new_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "outcome": "win",
+      "winner": 1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            5,
+            9
+          ],
+          "elapsed": 0.13845520000000278,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            7
+          ],
+          "depth": 3,
+          "nodes": 3172,
+          "tt_hits": 5,
+          "elapsed": 0.5001577000000026,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            7
+          ],
+          "elapsed": 0.5020819000000003,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            6
+          ],
+          "depth": 4,
+          "nodes": 3205,
+          "tt_hits": 13,
+          "elapsed": 0.5001463999999984,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            5
+          ],
+          "elapsed": 0.5004750000000016,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            5
+          ],
+          "depth": 4,
+          "nodes": 3200,
+          "tt_hits": 27,
+          "elapsed": 0.5002183999999943,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            4
+          ],
+          "elapsed": 0.5001846999999984,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            6
+          ],
+          "depth": 3,
+          "nodes": 3458,
+          "tt_hits": 0,
+          "elapsed": 0.5001557000000005,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            4
+          ],
+          "elapsed": 0.5072553000000042,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            6
+          ],
+          "depth": 2,
+          "nodes": 3523,
+          "tt_hits": 0,
+          "elapsed": 0.5001456000000033,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            6
+          ],
+          "elapsed": 0.5014727999999948,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            9
+          ],
+          "depth": 1,
+          "nodes": 2921,
+          "tt_hits": 0,
+          "elapsed": 0.4124247999999966,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            8
+          ],
+          "elapsed": 0.1515672999999964,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            6
+          ],
+          "depth": 1,
+          "nodes": 259,
+          "tt_hits": 0,
+          "elapsed": 0.04203170000000256,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            6
+          ],
+          "elapsed": 0.15721669999999932,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            7
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002226700000001358,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            5
+          ],
+          "elapsed": 0.5018558000000013,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            5
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0033238000000039847,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "new_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "outcome": "win",
+      "winner": -1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            8,
+            6
+          ],
+          "depth": 3,
+          "nodes": 3166,
+          "tt_hits": 5,
+          "elapsed": 0.5001378000000045,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            7
+          ],
+          "elapsed": 0.5026883000000026,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            7
+          ],
+          "depth": 3,
+          "nodes": 3286,
+          "tt_hits": 2,
+          "elapsed": 0.5001117999999991,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            7
+          ],
+          "elapsed": 0.500456800000002,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            9
+          ],
+          "depth": 3,
+          "nodes": 3366,
+          "tt_hits": 0,
+          "elapsed": 0.5001541999999972,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            10
+          ],
+          "elapsed": 0.5022438000000022,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            9
+          ],
+          "depth": 4,
+          "nodes": 3319,
+          "tt_hits": 2,
+          "elapsed": 0.5000750000000025,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            7
+          ],
+          "elapsed": 0.5019046000000031,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            7
+          ],
+          "depth": 4,
+          "nodes": 3386,
+          "tt_hits": 0,
+          "elapsed": 0.5000982000000036,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            9
+          ],
+          "elapsed": 0.5009847999999977,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            8
+          ],
+          "depth": 2,
+          "nodes": 3456,
+          "tt_hits": 0,
+          "elapsed": 0.5000933000000032,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            10
+          ],
+          "elapsed": 0.5037915999999996,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            10
+          ],
+          "depth": 2,
+          "nodes": 3355,
+          "tt_hits": 0,
+          "elapsed": 0.5001629999999935,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            8
+          ],
+          "elapsed": 0.501579200000009,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            6
+          ],
+          "depth": 2,
+          "nodes": 3669,
+          "tt_hits": 0,
+          "elapsed": 0.5001383000000033,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            2,
+            5
+          ],
+          "elapsed": 0.15353520000000742,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            7
+          ],
+          "depth": 3,
+          "nodes": 3585,
+          "tt_hits": 0,
+          "elapsed": 0.5001193999999884,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            11
+          ],
+          "elapsed": 0.500586300000009,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            12
+          ],
+          "depth": 3,
+          "nodes": 3587,
+          "tt_hits": 0,
+          "elapsed": 0.500142700000012,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            10
+          ],
+          "elapsed": 0.5071743000000026,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            6
+          ],
+          "depth": 2,
+          "nodes": 3659,
+          "tt_hits": 0,
+          "elapsed": 0.500180499999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            11,
+            5
+          ],
+          "elapsed": 0.1708999000000091,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            10
+          ],
+          "depth": 3,
+          "nodes": 3682,
+          "tt_hits": 0,
+          "elapsed": 0.5001148000000057,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            9
+          ],
+          "elapsed": 0.5038152000000053,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            6
+          ],
+          "depth": 3,
+          "nodes": 3694,
+          "tt_hits": 0,
+          "elapsed": 0.5001072999999963,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            2,
+            10
+          ],
+          "elapsed": 0.5067226999999974,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            1,
+            11
+          ],
+          "depth": 3,
+          "nodes": 3602,
+          "tt_hits": 0,
+          "elapsed": 0.5001151000000021,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            9
+          ],
+          "elapsed": 0.505696300000011,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            8
+          ],
+          "depth": 2,
+          "nodes": 3800,
+          "tt_hits": 0,
+          "elapsed": 0.5002111999999954,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            5
+          ],
+          "elapsed": 0.5011454999999927,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            11,
+            8
+          ],
+          "depth": 1,
+          "nodes": 3797,
+          "tt_hits": 0,
+          "elapsed": 0.5001658999999989,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            8
+          ],
+          "elapsed": 0.5004909999999967,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            9
+          ],
+          "depth": 1,
+          "nodes": 1989,
+          "tt_hits": 0,
+          "elapsed": 0.2529392999999942,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            6
+          ],
+          "elapsed": 0.5020595000000014,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            11
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0022522000000009257,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            4
+          ],
+          "elapsed": 0.5161489000000046,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            12
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0023776000000026443,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "new_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "outcome": "win",
+      "winner": 1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            8,
+            8
+          ],
+          "elapsed": 0.501861599999998,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            8
+          ],
+          "depth": 3,
+          "nodes": 3361,
+          "tt_hits": 8,
+          "elapsed": 0.5002444999999938,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            6
+          ],
+          "elapsed": 0.5021555999999947,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            7
+          ],
+          "depth": 3,
+          "nodes": 3444,
+          "tt_hits": 22,
+          "elapsed": 0.5000531000000024,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            10
+          ],
+          "elapsed": 0.5054562999999916,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            9
+          ],
+          "depth": 2,
+          "nodes": 3560,
+          "tt_hits": 0,
+          "elapsed": 0.500210899999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            7
+          ],
+          "elapsed": 0.5009607000000074,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            8
+          ],
+          "depth": 1,
+          "nodes": 3780,
+          "tt_hits": 0,
+          "elapsed": 0.5001462000000032,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            6
+          ],
+          "elapsed": 0.5040195000000125,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            9
+          ],
+          "depth": 2,
+          "nodes": 3824,
+          "tt_hits": 0,
+          "elapsed": 0.5001175999999958,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            9
+          ],
+          "elapsed": 0.501046400000007,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            11,
+            8
+          ],
+          "depth": 2,
+          "nodes": 3943,
+          "tt_hits": 0,
+          "elapsed": 0.5001430999999883,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            11,
+            5
+          ],
+          "elapsed": 0.5064560999999941,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            4
+          ],
+          "depth": 2,
+          "nodes": 4113,
+          "tt_hits": 0,
+          "elapsed": 0.500130299999995,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            5
+          ],
+          "elapsed": 0.5004883999999947,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            8
+          ],
+          "depth": 0,
+          "nodes": 4137,
+          "tt_hits": 0,
+          "elapsed": 0.5001115000000027,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            4
+          ],
+          "elapsed": 0.5041155999999916,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            3
+          ],
+          "depth": 2,
+          "nodes": 4183,
+          "tt_hits": 0,
+          "elapsed": 0.5001555999999994,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            11,
+            6
+          ],
+          "elapsed": 0.5021728999999908,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            13,
+            8
+          ],
+          "depth": 1,
+          "nodes": 2741,
+          "tt_hits": 0,
+          "elapsed": 0.32420879999999386,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            12,
+            8
+          ],
+          "elapsed": 0.1721379999999897,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            11,
+            10
+          ],
+          "depth": 1,
+          "nodes": 848,
+          "tt_hits": 0,
+          "elapsed": 0.10191820000000007,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            12,
+            11
+          ],
+          "elapsed": 0.17836870000000715,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            11
+          ],
+          "depth": 1,
+          "nodes": 251,
+          "tt_hits": 0,
+          "elapsed": 0.03229149999999947,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            10
+          ],
+          "elapsed": 0.18100630000000706,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            9
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0022753000000079737,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            14,
+            7
+          ],
+          "elapsed": 0.5110688999999979,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            12
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002232699999993315,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "new_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "outcome": "loss",
+      "winner": 1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            8,
+            8
+          ],
+          "depth": 3,
+          "nodes": 3295,
+          "tt_hits": 1,
+          "elapsed": 0.5001615000000044,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            8
+          ],
+          "elapsed": 0.5022136999999987,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            8
+          ],
+          "depth": 3,
+          "nodes": 3410,
+          "tt_hits": 0,
+          "elapsed": 0.5001055999999977,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            6
+          ],
+          "elapsed": 0.5008303000000041,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            5
+          ],
+          "depth": 4,
+          "nodes": 3419,
+          "tt_hits": 1,
+          "elapsed": 0.5001881999999966,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            8
+          ],
+          "elapsed": 0.5054786000000036,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            6
+          ],
+          "depth": 3,
+          "nodes": 3428,
+          "tt_hits": 0,
+          "elapsed": 0.5001842999999866,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            9
+          ],
+          "elapsed": 0.5049899999999923,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            11,
+            10
+          ],
+          "depth": 3,
+          "nodes": 3349,
+          "tt_hits": 0,
+          "elapsed": 0.5001644999999968,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            9
+          ],
+          "elapsed": 0.5007793000000049,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            5
+          ],
+          "depth": 3,
+          "nodes": 3138,
+          "tt_hits": 2,
+          "elapsed": 0.5000950000000017,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            4
+          ],
+          "elapsed": 0.17676009999999565,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            9
+          ],
+          "depth": 2,
+          "nodes": 272,
+          "tt_hits": 0,
+          "elapsed": 0.04749800000000448,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            7
+          ],
+          "elapsed": 0.5008298000000053,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            10
+          ],
+          "depth": 1,
+          "nodes": 106,
+          "tt_hits": 0,
+          "elapsed": 0.019297100000002843,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            7
+          ],
+          "elapsed": 0.5017775000000029,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            11,
+            7
+          ],
+          "depth": 1,
+          "nodes": 1,
+          "tt_hits": 0,
+          "elapsed": 0.002839899999997897,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            10
+          ],
+          "elapsed": 0.5084341999999964,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            11
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002463700000006952,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            11,
+            6
+          ],
+          "elapsed": 0.021923900000004437,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "new_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "outcome": "win",
+      "winner": 1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            6,
+            8
+          ],
+          "elapsed": 0.14692300000000103,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            6
+          ],
+          "depth": 3,
+          "nodes": 2704,
+          "tt_hits": 2,
+          "elapsed": 0.5001608999999974,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            8
+          ],
+          "elapsed": 0.5009629999999987,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            8
+          ],
+          "depth": 3,
+          "nodes": 2867,
+          "tt_hits": 0,
+          "elapsed": 0.5002262000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            9
+          ],
+          "elapsed": 0.5001958000000002,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            6
+          ],
+          "depth": 2,
+          "nodes": 3267,
+          "tt_hits": 0,
+          "elapsed": 0.5003505000000104,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            6
+          ],
+          "elapsed": 0.5003981999999922,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            9
+          ],
+          "depth": 3,
+          "nodes": 3003,
+          "tt_hits": 0,
+          "elapsed": 0.5001464999999996,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            7
+          ],
+          "elapsed": 0.5028884000000033,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            5
+          ],
+          "depth": 2,
+          "nodes": 2956,
+          "tt_hits": 0,
+          "elapsed": 0.5000890000000027,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            6
+          ],
+          "elapsed": 0.5108546999999959,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            5
+          ],
+          "depth": 2,
+          "nodes": 2253,
+          "tt_hits": 0,
+          "elapsed": 0.5002773000000076,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            4
+          ],
+          "elapsed": 0.21782729999999617,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            4
+          ],
+          "depth": 2,
+          "nodes": 2909,
+          "tt_hits": 0,
+          "elapsed": 0.5001623999999936,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            3
+          ],
+          "elapsed": 0.21078889999999717,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            5
+          ],
+          "depth": 1,
+          "nodes": 1926,
+          "tt_hits": 0,
+          "elapsed": 0.5003379999999993,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            9
+          ],
+          "elapsed": 0.5006200999999919,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            10
+          ],
+          "depth": 2,
+          "nodes": 3043,
+          "tt_hits": 0,
+          "elapsed": 0.5001525999999927,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            5
+          ],
+          "elapsed": 0.5067949999999968,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            4
+          ],
+          "depth": 3,
+          "nodes": 2238,
+          "tt_hits": 0,
+          "elapsed": 0.500613400000006,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            6
+          ],
+          "elapsed": 0.5173065000000037,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            7
+          ],
+          "depth": 2,
+          "nodes": 2715,
+          "tt_hits": 0,
+          "elapsed": 0.5002147000000008,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            7
+          ],
+          "elapsed": 0.5143447000000094,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            5
+          ],
+          "depth": 1,
+          "nodes": 2572,
+          "tt_hits": 0,
+          "elapsed": 0.5002139999999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            3
+          ],
+          "elapsed": 0.5084571999999952,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            2
+          ],
+          "depth": 2,
+          "nodes": 2062,
+          "tt_hits": 0,
+          "elapsed": 0.5008589000000114,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            10
+          ],
+          "elapsed": 0.5025969999999944,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            11
+          ],
+          "depth": 4,
+          "nodes": 2070,
+          "tt_hits": 0,
+          "elapsed": 0.5002163000000053,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            9
+          ],
+          "elapsed": 0.5011644000000075,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            10
+          ],
+          "depth": 4,
+          "nodes": 2375,
+          "tt_hits": 0,
+          "elapsed": 0.5002185000000026,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            6
+          ],
+          "elapsed": 0.5009220000000028,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            3
+          ],
+          "depth": 0,
+          "nodes": 2107,
+          "tt_hits": 0,
+          "elapsed": 0.5002262999999942,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            4
+          ],
+          "elapsed": 0.4397629000000052,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            10
+          ],
+          "depth": 2,
+          "nodes": 2491,
+          "tt_hits": 0,
+          "elapsed": 0.5002858999999944,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            8
+          ],
+          "elapsed": 0.502371999999994,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            12
+          ],
+          "depth": 2,
+          "nodes": 3042,
+          "tt_hits": 0,
+          "elapsed": 0.5001802000000026,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            13
+          ],
+          "elapsed": 0.2962746999999979,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            12
+          ],
+          "depth": 2,
+          "nodes": 2595,
+          "tt_hits": 0,
+          "elapsed": 0.5001677999999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            11
+          ],
+          "elapsed": 0.3035691999999983,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            5
+          ],
+          "depth": 2,
+          "nodes": 2555,
+          "tt_hits": 0,
+          "elapsed": 0.5002912000000066,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            5
+          ],
+          "elapsed": 0.5113451999999938,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            12
+          ],
+          "depth": 2,
+          "nodes": 2432,
+          "tt_hits": 0,
+          "elapsed": 0.5001669000000106,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            7
+          ],
+          "elapsed": 0.5178008000000034,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            10
+          ],
+          "depth": 1,
+          "nodes": 51,
+          "tt_hits": 0,
+          "elapsed": 0.012256000000007816,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            12
+          ],
+          "elapsed": 0.5186542000000003,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            9
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0035019999999974516,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            13
+          ],
+          "elapsed": 0.5030850999999927,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            8
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.003448300000002291,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "new_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "outcome": "win",
+      "winner": -1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            6,
+            8
+          ],
+          "depth": 3,
+          "nodes": 2315,
+          "tt_hits": 2,
+          "elapsed": 0.5001986000000045,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            6
+          ],
+          "elapsed": 0.5003893999999889,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            9
+          ],
+          "depth": 3,
+          "nodes": 2298,
+          "tt_hits": 0,
+          "elapsed": 0.5002314999999982,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            6
+          ],
+          "elapsed": 0.501223699999997,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            6
+          ],
+          "depth": 3,
+          "nodes": 2597,
+          "tt_hits": 0,
+          "elapsed": 0.5002422000000024,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            6
+          ],
+          "elapsed": 0.5034361999999959,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            6
+          ],
+          "depth": 3,
+          "nodes": 2495,
+          "tt_hits": 0,
+          "elapsed": 0.5003686000000016,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            8
+          ],
+          "elapsed": 0.5020866000000126,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            10
+          ],
+          "depth": 3,
+          "nodes": 2727,
+          "tt_hits": 0,
+          "elapsed": 0.5002185999999966,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            11
+          ],
+          "elapsed": 0.17120740000000012,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            9
+          ],
+          "depth": 3,
+          "nodes": 2457,
+          "tt_hits": 0,
+          "elapsed": 0.5002080000000007,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            5
+          ],
+          "elapsed": 0.5004091999999929,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            4
+          ],
+          "depth": 3,
+          "nodes": 847,
+          "tt_hits": 0,
+          "elapsed": 0.1405101000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            7
+          ],
+          "elapsed": 0.5048111999999918,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            4
+          ],
+          "depth": 2,
+          "nodes": 2263,
+          "tt_hits": 0,
+          "elapsed": 0.5001807000000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            8
+          ],
+          "elapsed": 0.5087841999999938,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            9
+          ],
+          "depth": 3,
+          "nodes": 2475,
+          "tt_hits": 0,
+          "elapsed": 0.5002100000000098,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            9
+          ],
+          "elapsed": 0.5143917000000044,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            7
+          ],
+          "depth": 2,
+          "nodes": 1599,
+          "tt_hits": 0,
+          "elapsed": 0.4197413999999924,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            4
+          ],
+          "elapsed": 0.5024914000000109,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            7
+          ],
+          "depth": 3,
+          "nodes": 3347,
+          "tt_hits": 0,
+          "elapsed": 0.5001002999999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            5
+          ],
+          "elapsed": 0.5009835999999979,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            4
+          ],
+          "depth": 2,
+          "nodes": 3712,
+          "tt_hits": 0,
+          "elapsed": 0.500130200000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            5
+          ],
+          "elapsed": 0.5037126999999941,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            5
+          ],
+          "depth": 1,
+          "nodes": 2265,
+          "tt_hits": 0,
+          "elapsed": 0.5001511000000107,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            3
+          ],
+          "elapsed": 0.5042839999999984,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            2
+          ],
+          "depth": 2,
+          "nodes": 3305,
+          "tt_hits": 0,
+          "elapsed": 0.4796967000000052,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            3
+          ],
+          "elapsed": 0.5136782000000011,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            2
+          ],
+          "depth": 3,
+          "nodes": 3550,
+          "tt_hits": 0,
+          "elapsed": 0.5002044999999953,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            3
+          ],
+          "elapsed": 0.5122997999999939,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            3
+          ],
+          "depth": 3,
+          "nodes": 3141,
+          "tt_hits": 0,
+          "elapsed": 0.5002256999999872,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            5
+          ],
+          "elapsed": 0.2348425000000134,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            5
+          ],
+          "depth": 1,
+          "nodes": 3715,
+          "tt_hits": 0,
+          "elapsed": 0.5001701999999852,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            4
+          ],
+          "elapsed": 0.5104344000000083,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            2
+          ],
+          "depth": 4,
+          "nodes": 3994,
+          "tt_hits": 0,
+          "elapsed": 0.5001531000000057,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            2
+          ],
+          "elapsed": 0.5057309000000032,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            1
+          ],
+          "depth": 4,
+          "nodes": 1048,
+          "tt_hits": 0,
+          "elapsed": 0.23799139999999852,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            0
+          ],
+          "elapsed": 0.32219259999999394,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            3
+          ],
+          "depth": 2,
+          "nodes": 1011,
+          "tt_hits": 0,
+          "elapsed": 0.1873792000000094,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            2,
+            4
+          ],
+          "elapsed": 0.5032534999999996,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            4
+          ],
+          "depth": 1,
+          "nodes": 73,
+          "tt_hits": 0,
+          "elapsed": 0.01631159999999454,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            2,
+            3
+          ],
+          "elapsed": 0.21446369999998183,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            1
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002663399999988769,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            5
+          ],
+          "elapsed": 0.5021231000000057,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            0
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0022931999999968866,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "new_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "outcome": "win",
+      "winner": 1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            8,
+            9
+          ],
+          "elapsed": 0.5009073000000228,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            6
+          ],
+          "depth": 4,
+          "nodes": 2033,
+          "tt_hits": 0,
+          "elapsed": 0.500269000000003,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            10
+          ],
+          "elapsed": 0.510997500000002,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            11
+          ],
+          "depth": 4,
+          "nodes": 2142,
+          "tt_hits": 0,
+          "elapsed": 0.5003422000000057,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            8
+          ],
+          "elapsed": 0.5033186999999941,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            8
+          ],
+          "depth": 2,
+          "nodes": 2488,
+          "tt_hits": 0,
+          "elapsed": 0.5001270999999861,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            5
+          ],
+          "elapsed": 0.5006702000000018,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            6
+          ],
+          "depth": 1,
+          "nodes": 1834,
+          "tt_hits": 0,
+          "elapsed": 0.5001011999999889,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            6
+          ],
+          "elapsed": 0.5073814999999797,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            9
+          ],
+          "depth": 3,
+          "nodes": 3368,
+          "tt_hits": 0,
+          "elapsed": 0.5002344000000107,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            7
+          ],
+          "elapsed": 0.5052110000000027,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            6
+          ],
+          "depth": 3,
+          "nodes": 3138,
+          "tt_hits": 0,
+          "elapsed": 0.500153800000021,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            6
+          ],
+          "elapsed": 0.16627090000000067,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            8
+          ],
+          "depth": 2,
+          "nodes": 1207,
+          "tt_hits": 0,
+          "elapsed": 0.19179429999999797,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            10
+          ],
+          "elapsed": 0.5072978999999975,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            9
+          ],
+          "depth": 1,
+          "nodes": 77,
+          "tt_hits": 0,
+          "elapsed": 0.014937000000003309,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            10
+          ],
+          "elapsed": 0.15883329999999773,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            7
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002752400000019861,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            5
+          ],
+          "elapsed": 0.5008609999999862,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            10
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0024644999999736683,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "new_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "outcome": "win",
+      "winner": -1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            8,
+            9
+          ],
+          "depth": 3,
+          "nodes": 2995,
+          "tt_hits": 4,
+          "elapsed": 0.500266900000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            10
+          ],
+          "elapsed": 0.5016788000000076,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            8
+          ],
+          "depth": 2,
+          "nodes": 3113,
+          "tt_hits": 0,
+          "elapsed": 0.5001460000000009,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            8
+          ],
+          "elapsed": 0.5008401000000049,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            6
+          ],
+          "depth": 4,
+          "nodes": 3477,
+          "tt_hits": 0,
+          "elapsed": 0.5001139000000023,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            5
+          ],
+          "elapsed": 0.12993009999999572,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            7
+          ],
+          "depth": 4,
+          "nodes": 3551,
+          "tt_hits": 0,
+          "elapsed": 0.5003892000000008,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            11
+          ],
+          "elapsed": 0.5047064999999975,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            12
+          ],
+          "depth": 5,
+          "nodes": 3541,
+          "tt_hits": 0,
+          "elapsed": 0.5002165000000218,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            7
+          ],
+          "elapsed": 0.5002234000000101,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            9
+          ],
+          "depth": 4,
+          "nodes": 3550,
+          "tt_hits": 0,
+          "elapsed": 0.5002245000000016,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            6
+          ],
+          "elapsed": 0.5002283999999975,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            4
+          ],
+          "depth": 2,
+          "nodes": 3598,
+          "tt_hits": 0,
+          "elapsed": 0.5000529999999799,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            6
+          ],
+          "elapsed": 0.5058207000000152,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            8
+          ],
+          "depth": 3,
+          "nodes": 3689,
+          "tt_hits": 0,
+          "elapsed": 0.5001896999999929,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            4
+          ],
+          "elapsed": 0.5036661000000038,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            3
+          ],
+          "depth": 3,
+          "nodes": 3662,
+          "tt_hits": 0,
+          "elapsed": 0.5000728999999922,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            10
+          ],
+          "elapsed": 0.501558899999992,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            5
+          ],
+          "depth": 2,
+          "nodes": 3738,
+          "tt_hits": 0,
+          "elapsed": 0.50007260000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            7
+          ],
+          "elapsed": 0.5024755000000027,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            5
+          ],
+          "depth": 3,
+          "nodes": 3730,
+          "tt_hits": 0,
+          "elapsed": 0.5002675999999724,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            4
+          ],
+          "elapsed": 0.5100093000000072,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            10,
+            7
+          ],
+          "depth": 3,
+          "nodes": 3803,
+          "tt_hits": 0,
+          "elapsed": 0.5001724999999908,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            3
+          ],
+          "elapsed": 0.5011843000000056,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            2
+          ],
+          "depth": 4,
+          "nodes": 3695,
+          "tt_hits": 0,
+          "elapsed": 0.500257199999993,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            3
+          ],
+          "elapsed": 0.5092974000000083,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            10
+          ],
+          "depth": 1,
+          "nodes": 329,
+          "tt_hits": 0,
+          "elapsed": 0.046383800000000974,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            8
+          ],
+          "elapsed": 0.5009251999999833,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            7
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002354600000018081,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            11
+          ],
+          "elapsed": 0.5066026000000079,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            3,
+            6
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.00222150000001875,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "new_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "outcome": "win",
+      "winner": 1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            7,
+            6
+          ],
+          "elapsed": 0.5019526000000099,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            6
+          ],
+          "depth": 4,
+          "nodes": 3292,
+          "tt_hits": 17,
+          "elapsed": 0.5001290000000154,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            7
+          ],
+          "elapsed": 0.5021051000000227,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            8
+          ],
+          "depth": 3,
+          "nodes": 3328,
+          "tt_hits": 0,
+          "elapsed": 0.5004298000000063,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            6
+          ],
+          "elapsed": 0.5006113000000028,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            6
+          ],
+          "depth": 4,
+          "nodes": 3526,
+          "tt_hits": 5,
+          "elapsed": 0.5002058000000034,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            8
+          ],
+          "elapsed": 0.5013480000000072,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            9
+          ],
+          "depth": 3,
+          "nodes": 3267,
+          "tt_hits": 0,
+          "elapsed": 0.5005682999999976,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            5
+          ],
+          "elapsed": 0.5020303000000013,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            4
+          ],
+          "depth": 4,
+          "nodes": 3777,
+          "tt_hits": 0,
+          "elapsed": 0.5001948000000027,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            7
+          ],
+          "elapsed": 0.5014119999999878,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            9
+          ],
+          "depth": 1,
+          "nodes": 143,
+          "tt_hits": 0,
+          "elapsed": 0.02046279999999001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            5
+          ],
+          "elapsed": 0.5043153999999959,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            4
+          ],
+          "depth": 1,
+          "nodes": 17,
+          "tt_hits": 0,
+          "elapsed": 0.004611100000005308,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            5
+          ],
+          "elapsed": 0.5050326000000211,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            10
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0023081000000217955,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": -1,
+          "move": [
+            7,
+            8
+          ],
+          "elapsed": 0.504386199999999,
+          "depth": 2
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            11
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0023883000000068932,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "new_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "outcome": "win",
+      "winner": -1,
+      "moves": [
+        {
+          "player": -1,
+          "move": [
+            7,
+            6
+          ],
+          "depth": 3,
+          "nodes": 2985,
+          "tt_hits": 12,
+          "elapsed": 0.50019020000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            6
+          ],
+          "elapsed": 0.5010715000000232,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            7
+          ],
+          "depth": 3,
+          "nodes": 3302,
+          "tt_hits": 3,
+          "elapsed": 0.5000782999999842,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            7
+          ],
+          "elapsed": 0.5017193000000191,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            4,
+            6
+          ],
+          "depth": 4,
+          "nodes": 3145,
+          "tt_hits": 0,
+          "elapsed": 0.5002597000000151,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            6
+          ],
+          "elapsed": 0.15420420000000945,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            6,
+            5
+          ],
+          "depth": 2,
+          "nodes": 3541,
+          "tt_hits": 0,
+          "elapsed": 0.5001858999999911,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            4
+          ],
+          "elapsed": 0.5034498999999926,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            5,
+            5
+          ],
+          "depth": 3,
+          "nodes": 3577,
+          "tt_hits": 0,
+          "elapsed": 0.5001569000000075,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            10
+          ],
+          "elapsed": 0.5015572000000077,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            9,
+            11
+          ],
+          "depth": 4,
+          "nodes": 3658,
+          "tt_hits": 0,
+          "elapsed": 0.5001095000000078,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            4
+          ],
+          "elapsed": 0.5026837000000057,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            5
+          ],
+          "depth": 1,
+          "nodes": 103,
+          "tt_hits": 0,
+          "elapsed": 0.018960999999990236,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            5
+          ],
+          "elapsed": 0.5043170999999802,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            4
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0030184999999960382,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            8
+          ],
+          "elapsed": 0.5054800999999998,
+          "depth": 2
+        },
+        {
+          "player": -1,
+          "move": [
+            8,
+            3
+          ],
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0024501000000043405,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ]
+    }
+  ],
+  "runtime": {
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "numpy": "2.0.2",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+  },
+  "two_ply_opening": {
+    "legacy_seconds": [
+      0.1282841,
+      0.12608540000000001,
+      0.12517210000000012,
+      0.12620330000000002,
+      0.12743099999999985
+    ],
+    "new_seconds": [
+      0.019219899999999956,
+      0.018251899999999877,
+      0.018869400000000036,
+      0.018599799999999833,
+      0.01878819999999992
+    ],
+    "median_speedup": 6.717157577628541
+  },
+  "summary": {
+    "win": 11,
+    "draw": 0,
+    "loss": 1
+  }
+}

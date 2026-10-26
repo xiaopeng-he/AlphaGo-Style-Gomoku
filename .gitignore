@@ -1,0 +1,10 @@
+__pycache__/
+.build/
+.venv/
+dist/
+brain_memory.json
+brain_memory_v2.json
+brain_memory_v2.json*.tmp
+brain_memory_v3.json
+brain_memory_v3.json*.tmp
+match_report_*.md

@@ -1,0 +1,8614 @@
+{
+  "baseline": "v2",
+  "seconds": 0.5,
+  "games": [
+    {
+      "pair": 0,
+      "v3_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            6,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3119,
+          "tt_hits": 6,
+          "elapsed": 0.5003924,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            8
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6259,
+          "tt_hits": 15,
+          "elapsed": 0.5001341000000004,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 8
+        },
+        {
+          "move": [
+            8,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3130,
+          "tt_hits": 4,
+          "elapsed": 0.5000995000000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            6
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6500,
+          "tt_hits": 22,
+          "elapsed": 0.5001239000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3245,
+          "tt_hits": 2,
+          "elapsed": 0.5001547999999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            8
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6564,
+          "tt_hits": 2,
+          "elapsed": 0.5001325999999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            7
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3315,
+          "tt_hits": 0,
+          "elapsed": 0.5000789999999995,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            8
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 6386,
+          "tt_hits": 6,
+          "elapsed": 0.5001162999999984,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            8
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 3356,
+          "tt_hits": 2,
+          "elapsed": 0.5001294999999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            9
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6702,
+          "tt_hits": 3,
+          "elapsed": 0.5000166999999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            4
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3393,
+          "tt_hits": 0,
+          "elapsed": 0.5001835999999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6509,
+          "tt_hits": 3,
+          "elapsed": 0.5000669000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            5
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3656,
+          "tt_hits": 0,
+          "elapsed": 0.5000654999999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            9
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7014,
+          "tt_hits": 0,
+          "elapsed": 0.5001142999999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            10
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3586,
+          "tt_hits": 0,
+          "elapsed": 0.5001417000000004,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            10
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6992,
+          "tt_hits": 0,
+          "elapsed": 0.5002169999999992,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            11
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3719,
+          "tt_hits": 0,
+          "elapsed": 0.500131099999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            6
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 6975,
+          "tt_hits": 0,
+          "elapsed": 0.48741209999999846,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 1228,
+          "tt_hits": 0,
+          "elapsed": 0.16863290000000042,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            6
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 41,
+          "tt_hits": 0,
+          "elapsed": 0.004568400000000139,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 266,
+          "tt_hits": 0,
+          "elapsed": 0.0391566000000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            3
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 1,
+          "tt_hits": 0,
+          "elapsed": 0.001958700000001201,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002366200000000873,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            4
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0014954999999989838,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0020837000000000216,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ],
+      "winner": -1,
+      "outcome": "loss"
+    },
+    {
+      "pair": 0,
+      "v3_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            6,
+            6
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0017205999999987398,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 15
+        },
+        {
+          "move": [
+            7,
+            8
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3136,
+          "tt_hits": 0,
+          "elapsed": 0.5001099,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6567,
+          "tt_hits": 7,
+          "elapsed": 0.5000916999999987,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            9
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3223,
+          "tt_hits": 0,
+          "elapsed": 0.5000651000000005,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            6
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6516,
+          "tt_hits": 47,
+          "elapsed": 0.5000489000000012,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            8
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3343,
+          "tt_hits": 0,
+          "elapsed": 0.5001299999999986,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6806,
+          "tt_hits": 0,
+          "elapsed": 0.5001854999999971,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            6
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3460,
+          "tt_hits": 0,
+          "elapsed": 0.5001849000000007,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            7
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 6883,
+          "tt_hits": 0,
+          "elapsed": 0.5000844000000022,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            8
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3438,
+          "tt_hits": 0,
+          "elapsed": 0.5000929000000021,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            8
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6914,
+          "tt_hits": 0,
+          "elapsed": 0.5001558999999993,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            7
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3527,
+          "tt_hits": 0,
+          "elapsed": 0.5000907000000012,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            9
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7070,
+          "tt_hits": 0,
+          "elapsed": 0.5000576999999993,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            7
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3517,
+          "tt_hits": 0,
+          "elapsed": 0.5001007999999985,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            7
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7180,
+          "tt_hits": 0,
+          "elapsed": 0.5001436999999989,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            4
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3628,
+          "tt_hits": 0,
+          "elapsed": 0.5001177999999982,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            6
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7022,
+          "tt_hits": 0,
+          "elapsed": 0.5001330999999993,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            6
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3670,
+          "tt_hits": 0,
+          "elapsed": 0.5003241999999979,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            5
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7367,
+          "tt_hits": 0,
+          "elapsed": 0.500088899999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            4
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3783,
+          "tt_hits": 0,
+          "elapsed": 0.500199300000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 7228,
+          "tt_hits": 0,
+          "elapsed": 0.500134899999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            3
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3756,
+          "tt_hits": 0,
+          "elapsed": 0.5000877000000017,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            5
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 7196,
+          "tt_hits": 0,
+          "elapsed": 0.5001114999999992,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3787,
+          "tt_hits": 0,
+          "elapsed": 0.5001730999999978,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            8
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7308,
+          "tt_hits": 0,
+          "elapsed": 0.5001171000000006,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            5
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3778,
+          "tt_hits": 0,
+          "elapsed": 0.5000891000000003,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            4
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 4212,
+          "tt_hits": 0,
+          "elapsed": 0.2978196000000004,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            5
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 2449,
+          "tt_hits": 0,
+          "elapsed": 0.32707770000000025,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            7
+          ],
+          "player": -1,
+          "depth": 0,
+          "nodes": 7928,
+          "tt_hits": 0,
+          "elapsed": 0.500150099999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3989,
+          "tt_hits": 0,
+          "elapsed": 0.5001578000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            10
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 3836,
+          "tt_hits": 0,
+          "elapsed": 0.24415559999999914,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            9
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 269,
+          "tt_hits": 0,
+          "elapsed": 0.03512840000000139,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            8
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 2501,
+          "tt_hits": 0,
+          "elapsed": 0.16085869999999858,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            9
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 1,
+          "tt_hits": 0,
+          "elapsed": 0.002389999999998338,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            11
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0016311999999985005,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            12
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0021175000000006605,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            7
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.001444200000001672,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        }
+      ],
+      "winner": -1,
+      "outcome": "win"
+    },
+    {
+      "pair": 1,
+      "v3_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            8,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3154,
+          "tt_hits": 5,
+          "elapsed": 0.5001540999999996,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            7
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6357,
+          "tt_hits": 22,
+          "elapsed": 0.5002111000000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            7
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3009,
+          "tt_hits": 2,
+          "elapsed": 0.5001049999999978,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6547,
+          "tt_hits": 2,
+          "elapsed": 0.5001305000000009,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            9
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3324,
+          "tt_hits": 0,
+          "elapsed": 0.5002060999999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            10
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 6510,
+          "tt_hits": 8,
+          "elapsed": 0.5001274999999978,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            9
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 3308,
+          "tt_hits": 2,
+          "elapsed": 0.5000839999999975,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            9
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6573,
+          "tt_hits": 3,
+          "elapsed": 0.5000765999999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            8
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3383,
+          "tt_hits": 0,
+          "elapsed": 0.5002597000000009,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            5
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6635,
+          "tt_hits": 3,
+          "elapsed": 0.5001998999999984,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            9
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3651,
+          "tt_hits": 0,
+          "elapsed": 0.5002437999999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            7
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7021,
+          "tt_hits": 0,
+          "elapsed": 0.5001756999999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            7
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3688,
+          "tt_hits": 0,
+          "elapsed": 0.5002142999999961,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            10
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 7206,
+          "tt_hits": 0,
+          "elapsed": 0.5001656000000025,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            11
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3674,
+          "tt_hits": 0,
+          "elapsed": 0.5001215999999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            10
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 6975,
+          "tt_hits": 0,
+          "elapsed": 0.48434879999999936,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            9
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 1228,
+          "tt_hits": 0,
+          "elapsed": 0.16572670000000045,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            9
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 41,
+          "tt_hits": 0,
+          "elapsed": 0.004729900000000953,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            6
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 266,
+          "tt_hits": 0,
+          "elapsed": 0.03866659999999911,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            5
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 1,
+          "tt_hits": 0,
+          "elapsed": 0.0017545000000041,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            7
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0020905000000013274,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            5
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0013713999999964699,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            10
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002057299999997042,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ],
+      "winner": -1,
+      "outcome": "loss"
+    },
+    {
+      "pair": 1,
+      "v3_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            8,
+            6
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6509,
+          "tt_hits": 30,
+          "elapsed": 0.5001013000000043,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3196,
+          "tt_hits": 5,
+          "elapsed": 0.5000910999999988,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            7
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6630,
+          "tt_hits": 21,
+          "elapsed": 0.5001403999999994,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3348,
+          "tt_hits": 0,
+          "elapsed": 0.5000926999999962,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            8
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6662,
+          "tt_hits": 1,
+          "elapsed": 0.5001286999999977,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3409,
+          "tt_hits": 0,
+          "elapsed": 0.5001312000000055,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            7
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 6854,
+          "tt_hits": 0,
+          "elapsed": 0.5001661999999953,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            5
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3477,
+          "tt_hits": 0,
+          "elapsed": 0.5000927000000033,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            9
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 6802,
+          "tt_hits": 0,
+          "elapsed": 0.5000751999999977,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            6
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3388,
+          "tt_hits": 0,
+          "elapsed": 0.5001594999999952,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            11
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 6800,
+          "tt_hits": 0,
+          "elapsed": 0.5001292000000035,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            10
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 3425,
+          "tt_hits": 2,
+          "elapsed": 0.500138800000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            9
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6635,
+          "tt_hits": 2,
+          "elapsed": 0.5001352999999966,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            6
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3572,
+          "tt_hits": 0,
+          "elapsed": 0.5001721000000003,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            8
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6757,
+          "tt_hits": 1,
+          "elapsed": 0.5001460000000009,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            6
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 259,
+          "tt_hits": 0,
+          "elapsed": 0.03741469999999936,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            9
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 200,
+          "tt_hits": 0,
+          "elapsed": 0.016860799999996345,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            12,
+            10
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 119,
+          "tt_hits": 0,
+          "elapsed": 0.01844040000000291,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 122,
+          "tt_hits": 0,
+          "elapsed": 0.010566300000000695,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            5
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 1586,
+          "tt_hits": 0,
+          "elapsed": 0.21561879999999434,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 1,
+          "tt_hits": 0,
+          "elapsed": 0.0016511000000036802,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            4
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0021064999999964584,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            3
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0014518000000052211,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0020360999999979867,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ],
+      "winner": 1,
+      "outcome": "loss"
+    },
+    {
+      "pair": 2,
+      "v3_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            7,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3298,
+          "tt_hits": 0,
+          "elapsed": 0.5000902000000025,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            5
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6993,
+          "tt_hits": 1,
+          "elapsed": 0.5001151000000021,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            8
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 3410,
+          "tt_hits": 0,
+          "elapsed": 0.5000670000000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6841,
+          "tt_hits": 22,
+          "elapsed": 0.5001413999999968,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            7
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 3429,
+          "tt_hits": 0,
+          "elapsed": 0.5001567999999992,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            7
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6973,
+          "tt_hits": 23,
+          "elapsed": 0.5001543999999996,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            7
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 3382,
+          "tt_hits": 0,
+          "elapsed": 0.500256499999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            6
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6665,
+          "tt_hits": 59,
+          "elapsed": 0.5001535999999973,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            4
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3434,
+          "tt_hits": 0,
+          "elapsed": 0.5000890000000027,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            8
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6598,
+          "tt_hits": 21,
+          "elapsed": 0.5001245999999995,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            9
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3544,
+          "tt_hits": 0,
+          "elapsed": 0.5001441,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            6
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6780,
+          "tt_hits": 6,
+          "elapsed": 0.5001243999999971,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            8
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3502,
+          "tt_hits": 0,
+          "elapsed": 0.5001462999999973,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            8
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7336,
+          "tt_hits": 0,
+          "elapsed": 0.5001128000000037,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            10
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3653,
+          "tt_hits": 0,
+          "elapsed": 0.500065499999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            11
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6757,
+          "tt_hits": 0,
+          "elapsed": 0.5001180000000005,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            10
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3593,
+          "tt_hits": 0,
+          "elapsed": 0.5001531999999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            11
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 6679,
+          "tt_hits": 31,
+          "elapsed": 0.5001754000000034,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            10
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3577,
+          "tt_hits": 4,
+          "elapsed": 0.5001838000000021,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            10
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 7089,
+          "tt_hits": 1,
+          "elapsed": 0.5001627999999982,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            10
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3794,
+          "tt_hits": 0,
+          "elapsed": 0.5000927999999973,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            10
+          ],
+          "player": 1,
+          "depth": 7,
+          "nodes": 7000,
+          "tt_hits": 3,
+          "elapsed": 0.5001644000000027,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            11
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 3747,
+          "tt_hits": 0,
+          "elapsed": 0.500495199999996,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            12
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 7035,
+          "tt_hits": 1,
+          "elapsed": 0.5001810000000049,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            9
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 3795,
+          "tt_hits": 1,
+          "elapsed": 0.5001490999999945,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            7
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6850,
+          "tt_hits": 2,
+          "elapsed": 0.500101100000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            4
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3894,
+          "tt_hits": 0,
+          "elapsed": 0.5001959000000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 7088,
+          "tt_hits": 0,
+          "elapsed": 0.5002013000000005,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            11,
+            9
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3913,
+          "tt_hits": 0,
+          "elapsed": 0.5001934000000006,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            9
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7202,
+          "tt_hits": 0,
+          "elapsed": 0.5001741999999965,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            8
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 3955,
+          "tt_hits": 0,
+          "elapsed": 0.5001298000000034,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 7072,
+          "tt_hits": 0,
+          "elapsed": 0.5001577999999967,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            8
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 4069,
+          "tt_hits": 0,
+          "elapsed": 0.5001395000000031,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            9
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7376,
+          "tt_hits": 0,
+          "elapsed": 0.5000741000000062,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            8
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3863,
+          "tt_hits": 0,
+          "elapsed": 0.5001369000000011,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            8
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7466,
+          "tt_hits": 0,
+          "elapsed": 0.5001031999999981,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            12
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 4296,
+          "tt_hits": 0,
+          "elapsed": 0.5001043999999979,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            9
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 7601,
+          "tt_hits": 0,
+          "elapsed": 0.5001582999999954,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            11
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 4224,
+          "tt_hits": 0,
+          "elapsed": 0.500173299999993,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            12
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 7049,
+          "tt_hits": 0,
+          "elapsed": 0.5001464000000055,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            6
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 4074,
+          "tt_hits": 0,
+          "elapsed": 0.5000899000000061,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            12
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7631,
+          "tt_hits": 0,
+          "elapsed": 0.5001225000000034,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            9
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 4353,
+          "tt_hits": 0,
+          "elapsed": 0.5001638999999898,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            7
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 7686,
+          "tt_hits": 0,
+          "elapsed": 0.5001522000000023,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            2,
+            7
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 4457,
+          "tt_hits": 0,
+          "elapsed": 0.5001079999999973,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            9
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7468,
+          "tt_hits": 0,
+          "elapsed": 0.5000943999999947,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            12
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 4159,
+          "tt_hits": 0,
+          "elapsed": 0.500175100000007,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            6
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7304,
+          "tt_hits": 0,
+          "elapsed": 0.5000888000000003,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            6
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 4304,
+          "tt_hits": 0,
+          "elapsed": 0.500150000000005,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            4
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 7364,
+          "tt_hits": 0,
+          "elapsed": 0.5001271000000003,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            11,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 4296,
+          "tt_hits": 0,
+          "elapsed": 0.500121699999994,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            12,
+            6
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 7461,
+          "tt_hits": 0,
+          "elapsed": 0.500119600000005,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 4305,
+          "tt_hits": 0,
+          "elapsed": 0.5001510000000025,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            4
+          ],
+          "player": 1,
+          "depth": 0,
+          "nodes": 8282,
+          "tt_hits": 0,
+          "elapsed": 0.5004129999999947,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 910,
+          "tt_hits": 0,
+          "elapsed": 0.11069480000000453,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            4
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 53,
+          "tt_hits": 0,
+          "elapsed": 0.005752700000002164,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            2
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 633,
+          "tt_hits": 0,
+          "elapsed": 0.0741302999999931,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            3
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 49,
+          "tt_hits": 0,
+          "elapsed": 0.005182099999998968,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            5
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 571,
+          "tt_hits": 0,
+          "elapsed": 0.06783959999999922,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            3
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 1,
+          "tt_hits": 0,
+          "elapsed": 0.001791400000001886,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            6
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0019099000000011301,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0019676999999944655,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            3
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0021519000000012056,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ],
+      "winner": -1,
+      "outcome": "loss"
+    },
+    {
+      "pair": 2,
+      "v3_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            7,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7022,
+          "tt_hits": 0,
+          "elapsed": 0.5001809000000037,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 9
+        },
+        {
+          "move": [
+            6,
+            7
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3451,
+          "tt_hits": 0,
+          "elapsed": 0.500110399999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            7
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 6651,
+          "tt_hits": 46,
+          "elapsed": 0.5001585999999918,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            4
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3367,
+          "tt_hits": 1,
+          "elapsed": 0.5001512000000048,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            8
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6678,
+          "tt_hits": 0,
+          "elapsed": 0.500086500000009,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            9
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3380,
+          "tt_hits": 0,
+          "elapsed": 0.5001821999999976,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            7
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6679,
+          "tt_hits": 0,
+          "elapsed": 0.5001810999999918,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            8
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3492,
+          "tt_hits": 0,
+          "elapsed": 0.50014800000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            5
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6791,
+          "tt_hits": 0,
+          "elapsed": 0.5001215999999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            8
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3491,
+          "tt_hits": 0,
+          "elapsed": 0.5001823000000059,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            5
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7017,
+          "tt_hits": 0,
+          "elapsed": 0.5002166000000017,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            5
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3551,
+          "tt_hits": 0,
+          "elapsed": 0.5001800000000003,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            6
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7152,
+          "tt_hits": 0,
+          "elapsed": 0.5000816000000015,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            9
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3579,
+          "tt_hits": 0,
+          "elapsed": 0.5001218000000023,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            10
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7028,
+          "tt_hits": 0,
+          "elapsed": 0.5001113000000004,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            9
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3596,
+          "tt_hits": 0,
+          "elapsed": 0.5001510000000025,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            10
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7194,
+          "tt_hits": 0,
+          "elapsed": 0.5002028999999908,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            4
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3699,
+          "tt_hits": 0,
+          "elapsed": 0.5002428000000094,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            9
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7148,
+          "tt_hits": 0,
+          "elapsed": 0.5000995999999986,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            6
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3805,
+          "tt_hits": 0,
+          "elapsed": 0.5002404000000098,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            7
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7289,
+          "tt_hits": 0,
+          "elapsed": 0.5010773999999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            11,
+            9
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3623,
+          "tt_hits": 0,
+          "elapsed": 0.5001876999999979,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6748,
+          "tt_hits": 0,
+          "elapsed": 0.5002880999999917,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            3
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3665,
+          "tt_hits": 0,
+          "elapsed": 0.5002324000000016,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            2
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 6010,
+          "tt_hits": 4,
+          "elapsed": 0.5002441999999974,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            8
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3569,
+          "tt_hits": 0,
+          "elapsed": 0.5001098999999982,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            10
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6253,
+          "tt_hits": 0,
+          "elapsed": 0.5000936999999936,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            11
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3503,
+          "tt_hits": 0,
+          "elapsed": 0.5001701000000054,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            9
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 2993,
+          "tt_hits": 0,
+          "elapsed": 0.5262941999999953,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 1050,
+          "tt_hits": 0,
+          "elapsed": 0.5008677000000006,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            10
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 4502,
+          "tt_hits": 0,
+          "elapsed": 0.5001515000000012,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            10
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3040,
+          "tt_hits": 0,
+          "elapsed": 0.500197600000007,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            7
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 5969,
+          "tt_hits": 0,
+          "elapsed": 0.5001615999999984,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            5
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3250,
+          "tt_hits": 0,
+          "elapsed": 0.5002112000000096,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            6
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 6371,
+          "tt_hits": 0,
+          "elapsed": 0.5001730999999978,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            4
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3711,
+          "tt_hits": 0,
+          "elapsed": 0.5001733000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            12,
+            9
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7032,
+          "tt_hits": 0,
+          "elapsed": 0.5002190000000013,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            11,
+            8
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3655,
+          "tt_hits": 0,
+          "elapsed": 0.5001912000000033,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            12,
+            7
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6890,
+          "tt_hits": 3,
+          "elapsed": 0.5002027000000027,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            13,
+            7
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3837,
+          "tt_hits": 0,
+          "elapsed": 0.5001233000000127,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            11
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6935,
+          "tt_hits": 0,
+          "elapsed": 0.5000705000000067,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            12
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3925,
+          "tt_hits": 0,
+          "elapsed": 0.5001888999999977,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            4
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7097,
+          "tt_hits": 0,
+          "elapsed": 0.5001031999999981,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            12,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 4052,
+          "tt_hits": 0,
+          "elapsed": 0.5000684000000035,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            10
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7408,
+          "tt_hits": 0,
+          "elapsed": 0.5001138999999881,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 4218,
+          "tt_hits": 0,
+          "elapsed": 0.5001126999999883,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            7
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 7411,
+          "tt_hits": 0,
+          "elapsed": 0.5001404000000065,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            13,
+            8
+          ],
+          "player": 1,
+          "depth": 0,
+          "nodes": 4310,
+          "tt_hits": 0,
+          "elapsed": 0.5001058,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            8
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7510,
+          "tt_hits": 0,
+          "elapsed": 0.5002561000000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            10
+          ],
+          "player": 1,
+          "depth": 0,
+          "nodes": 4375,
+          "tt_hits": 0,
+          "elapsed": 0.5000829999999894,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            12
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7800,
+          "tt_hits": 0,
+          "elapsed": 0.5000296999999989,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            6
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4598,
+          "tt_hits": 0,
+          "elapsed": 0.500052199999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            5
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7838,
+          "tt_hits": 0,
+          "elapsed": 0.5001297999999963,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            4
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4502,
+          "tt_hits": 0,
+          "elapsed": 0.5001760000000104,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            4
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 7806,
+          "tt_hits": 0,
+          "elapsed": 0.5001661000000013,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            10
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4585,
+          "tt_hits": 0,
+          "elapsed": 0.5000840999999951,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            4
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7763,
+          "tt_hits": 1,
+          "elapsed": 0.5001076000000069,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            1,
+            3
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4743,
+          "tt_hits": 0,
+          "elapsed": 0.500163900000004,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            9
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 8116,
+          "tt_hits": 0,
+          "elapsed": 0.5000938000000019,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            9
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4718,
+          "tt_hits": 0,
+          "elapsed": 0.5001435000000072,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            5
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7987,
+          "tt_hits": 0,
+          "elapsed": 0.5000990999999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            2
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4748,
+          "tt_hits": 0,
+          "elapsed": 0.5001745,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            1
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 8354,
+          "tt_hits": 0,
+          "elapsed": 0.5000864999999948,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            13
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4886,
+          "tt_hits": 0,
+          "elapsed": 0.5000835000000023,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            11
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 7841,
+          "tt_hits": 2,
+          "elapsed": 0.5001120000000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            11
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 4824,
+          "tt_hits": 0,
+          "elapsed": 0.5000716000000125,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            12
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 8051,
+          "tt_hits": 11,
+          "elapsed": 0.5003466000000003,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            2,
+            6
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4785,
+          "tt_hits": 0,
+          "elapsed": 0.500138299999989,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            13
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 8043,
+          "tt_hits": 2,
+          "elapsed": 0.5001215999999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            11
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4901,
+          "tt_hits": 0,
+          "elapsed": 0.5001233999999926,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            12
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 8372,
+          "tt_hits": 0,
+          "elapsed": 0.500105099999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            11
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 5111,
+          "tt_hits": 0,
+          "elapsed": 0.5001086999999984,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            11
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 8190,
+          "tt_hits": 0,
+          "elapsed": 0.5001558000000017,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            10
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 5055,
+          "tt_hits": 0,
+          "elapsed": 0.5001531999999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            12
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 8347,
+          "tt_hits": 0,
+          "elapsed": 0.5001091999999971,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            12
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 5189,
+          "tt_hits": 0,
+          "elapsed": 0.5001366999999988,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            11
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 8327,
+          "tt_hits": 1,
+          "elapsed": 0.5000811000000027,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            13,
+            5
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 5249,
+          "tt_hits": 0,
+          "elapsed": 0.5001122000000038,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            12
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 8623,
+          "tt_hits": 0,
+          "elapsed": 0.5000603000000012,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            1,
+            12
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 5505,
+          "tt_hits": 0,
+          "elapsed": 0.5000935999999996,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            11
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 8752,
+          "tt_hits": 0,
+          "elapsed": 0.5000950000000017,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            11,
+            11
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 5045,
+          "tt_hits": 5,
+          "elapsed": 0.5001251000000053,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            13,
+            6
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 8140,
+          "tt_hits": 14,
+          "elapsed": 0.5001078999999891,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            2,
+            9
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4899,
+          "tt_hits": 0,
+          "elapsed": 0.5001120000000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            10
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7690,
+          "tt_hits": 6,
+          "elapsed": 0.5001225000000034,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            6
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4682,
+          "tt_hits": 12,
+          "elapsed": 0.5001468999999901,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            8
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 7296,
+          "tt_hits": 2,
+          "elapsed": 0.5001011999999889,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            13
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 4762,
+          "tt_hits": 2,
+          "elapsed": 0.5001046999999943,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            10
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7781,
+          "tt_hits": 0,
+          "elapsed": 0.5000881999999933,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            0,
+            10
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4879,
+          "tt_hits": 0,
+          "elapsed": 0.5001251999999994,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            13
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 8040,
+          "tt_hits": 1,
+          "elapsed": 0.500175800000008,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            2,
+            14
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4471,
+          "tt_hits": 0,
+          "elapsed": 0.5001150000000081,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            3
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7855,
+          "tt_hits": 0,
+          "elapsed": 0.5000636000000043,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            4
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 5151,
+          "tt_hits": 0,
+          "elapsed": 0.5001151999999962,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            1
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7464,
+          "tt_hits": 47,
+          "elapsed": 0.5001429000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            2
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 4932,
+          "tt_hits": 37,
+          "elapsed": 0.5001312999999925,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            5
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7729,
+          "tt_hits": 60,
+          "elapsed": 0.5001728999999955,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            2,
+            2
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 5154,
+          "tt_hits": 5,
+          "elapsed": 0.5001622999999995,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            3
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 8500,
+          "tt_hits": 12,
+          "elapsed": 0.5001007999999985,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            2
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 5302,
+          "tt_hits": 2,
+          "elapsed": 0.5001007000000044,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            2
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 8046,
+          "tt_hits": 3,
+          "elapsed": 0.5000756999999965,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            0,
+            9
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 5388,
+          "tt_hits": 0,
+          "elapsed": 0.5000459999999975,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            9
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 8178,
+          "tt_hits": 22,
+          "elapsed": 0.5001677999999998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            1
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 5676,
+          "tt_hits": 3,
+          "elapsed": 0.5001254999999958,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            0,
+            4
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 8709,
+          "tt_hits": 71,
+          "elapsed": 0.5001146000000034,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            3
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 5760,
+          "tt_hits": 7,
+          "elapsed": 0.5001040000000074,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            3
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 9415,
+          "tt_hits": 3,
+          "elapsed": 0.5000976999999978,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            0
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 5766,
+          "tt_hits": 0,
+          "elapsed": 0.5000658999999956,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            1
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 9230,
+          "tt_hits": 0,
+          "elapsed": 0.5001172000000054,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            3
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 5872,
+          "tt_hits": 0,
+          "elapsed": 0.5000926000000021,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            1
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 9070,
+          "tt_hits": 0,
+          "elapsed": 0.500111000000004,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            1
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6343,
+          "tt_hits": 0,
+          "elapsed": 0.5000996999999927,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            0,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 10236,
+          "tt_hits": 0,
+          "elapsed": 0.5001038000000051,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            1,
+            5
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6631,
+          "tt_hits": 0,
+          "elapsed": 0.5001407000000029,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            0,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 10482,
+          "tt_hits": 0,
+          "elapsed": 0.5001247000000149,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            2
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6687,
+          "tt_hits": 0,
+          "elapsed": 0.500107799999995,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            0
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 10393,
+          "tt_hits": 2,
+          "elapsed": 0.5001105000000052,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            0,
+            7
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6704,
+          "tt_hits": 2,
+          "elapsed": 0.5000679999999988,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            7
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 10377,
+          "tt_hits": 3,
+          "elapsed": 0.5000994000000105,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            3
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6502,
+          "tt_hits": 1,
+          "elapsed": 0.5001218000000165,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            3
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 10757,
+          "tt_hits": 4,
+          "elapsed": 0.5000890000000027,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            1,
+            8
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6580,
+          "tt_hits": 0,
+          "elapsed": 0.5001480000000242,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            1
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 10957,
+          "tt_hits": 0,
+          "elapsed": 0.5001135999999917,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            1
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6639,
+          "tt_hits": 0,
+          "elapsed": 0.5001383999999973,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            0,
+            3
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 11444,
+          "tt_hits": 0,
+          "elapsed": 0.500044900000006,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            0,
+            2
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6760,
+          "tt_hits": 9,
+          "elapsed": 0.5000992000000224,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            2
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 10633,
+          "tt_hits": 40,
+          "elapsed": 0.500070500000021,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            0
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 6645,
+          "tt_hits": 6,
+          "elapsed": 0.5001038000000051,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            4
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 10368,
+          "tt_hits": 8,
+          "elapsed": 0.5000846000000081,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            0
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6775,
+          "tt_hits": 28,
+          "elapsed": 0.5001345000000015,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            13,
+            4
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 10931,
+          "tt_hits": 0,
+          "elapsed": 0.5001009000000067,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            12,
+            4
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 7406,
+          "tt_hits": 0,
+          "elapsed": 0.5000554000000079,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            0
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 10669,
+          "tt_hits": 1,
+          "elapsed": 0.5000600999999847,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            2
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 6959,
+          "tt_hits": 0,
+          "elapsed": 0.5000563000000113,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            2
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 10909,
+          "tt_hits": 1,
+          "elapsed": 0.5000933999999972,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            12,
+            5
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6996,
+          "tt_hits": 0,
+          "elapsed": 0.5001043000000038,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            3
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 11602,
+          "tt_hits": 0,
+          "elapsed": 0.5000552000000198,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            5
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7159,
+          "tt_hits": 0,
+          "elapsed": 0.5000852000000009,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            5
+          ],
+          "player": -1,
+          "depth": 7,
+          "nodes": 9719,
+          "tt_hits": 39,
+          "elapsed": 0.5001029000000017,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            0,
+            11
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 6404,
+          "tt_hits": 15,
+          "elapsed": 0.5000903000000108,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            0,
+            8
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 9781,
+          "tt_hits": 47,
+          "elapsed": 0.500051099999979,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            11,
+            4
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 6591,
+          "tt_hits": 13,
+          "elapsed": 0.5000637999999924,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            0,
+            12
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 10126,
+          "tt_hits": 17,
+          "elapsed": 0.5000930999999866,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            12
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6187,
+          "tt_hits": 49,
+          "elapsed": 0.5000772999999867,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            12,
+            10
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 10024,
+          "tt_hits": 58,
+          "elapsed": 0.5001052999999729,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            13,
+            10
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6270,
+          "tt_hits": 13,
+          "elapsed": 0.5000685999999916,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            13,
+            11
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 9858,
+          "tt_hits": 43,
+          "elapsed": 0.5000570999999923,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            11,
+            12
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6194,
+          "tt_hits": 23,
+          "elapsed": 0.500036300000005,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            12,
+            12
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 10119,
+          "tt_hits": 72,
+          "elapsed": 0.5000946000000113,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            12,
+            2
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 6680,
+          "tt_hits": 49,
+          "elapsed": 0.5000806999999838,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            12,
+            3
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 9736,
+          "tt_hits": 136,
+          "elapsed": 0.5000543000000164,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            12,
+            13
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 6617,
+          "tt_hits": 77,
+          "elapsed": 0.500068299999981,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            13
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 9614,
+          "tt_hits": 156,
+          "elapsed": 0.5000554000000079,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            14
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6935,
+          "tt_hits": 93,
+          "elapsed": 0.500033000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            14
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 10514,
+          "tt_hits": 103,
+          "elapsed": 0.5001138000000083,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            14
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6984,
+          "tt_hits": 90,
+          "elapsed": 0.5000766999999939,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            14
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 10998,
+          "tt_hits": 127,
+          "elapsed": 0.500039600000008,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            14
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 7199,
+          "tt_hits": 66,
+          "elapsed": 0.500062899999989,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            14
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 10520,
+          "tt_hits": 116,
+          "elapsed": 0.5000444000000073,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            1,
+            4
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 7092,
+          "tt_hits": 124,
+          "elapsed": 0.5000538999999833,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            3
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 10681,
+          "tt_hits": 247,
+          "elapsed": 0.5000732000000028,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            14,
+            10
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 7168,
+          "tt_hits": 158,
+          "elapsed": 0.500074699999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            1
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 10037,
+          "tt_hits": 92,
+          "elapsed": 0.5000732999999968,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            14,
+            0
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 7302,
+          "tt_hits": 91,
+          "elapsed": 0.5000303999999858,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            14,
+            4
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 10957,
+          "tt_hits": 44,
+          "elapsed": 0.5000947000000053,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            14,
+            9
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 8147,
+          "tt_hits": 59,
+          "elapsed": 0.500060000000019,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            14,
+            8
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 11551,
+          "tt_hits": 155,
+          "elapsed": 0.5000659999999755,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            14,
+            5
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 7946,
+          "tt_hits": 251,
+          "elapsed": 0.5000846000000081,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            14,
+            11
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 11724,
+          "tt_hits": 305,
+          "elapsed": 0.5000394000000199,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            14
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 9098,
+          "tt_hits": 325,
+          "elapsed": 0.5000579999999957,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            0
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 12684,
+          "tt_hits": 1064,
+          "elapsed": 0.500071399999996,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            13,
+            3
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 10036,
+          "tt_hits": 505,
+          "elapsed": 0.5000442999999848,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            14
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 13544,
+          "tt_hits": 1168,
+          "elapsed": 0.5000582000000122,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            0
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 11282,
+          "tt_hits": 958,
+          "elapsed": 0.5000541999999939,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            7
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 15385,
+          "tt_hits": 2577,
+          "elapsed": 0.5000697000000116,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            9
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 12296,
+          "tt_hits": 2015,
+          "elapsed": 0.5000495000000171,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            2
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 15797,
+          "tt_hits": 2589,
+          "elapsed": 0.5000483000000031,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            11,
+            6
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 12483,
+          "tt_hits": 2034,
+          "elapsed": 0.5000392000000033,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            8
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 15941,
+          "tt_hits": 2595,
+          "elapsed": 0.5000536999999952,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            13
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 12450,
+          "tt_hits": 2034,
+          "elapsed": 0.5000462999999797,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            12,
+            6
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 14152,
+          "tt_hits": 2393,
+          "elapsed": 0.5000626000000068,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            1,
+            6
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 11173,
+          "tt_hits": 1979,
+          "elapsed": 0.5000488999999959,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            0
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 16258,
+          "tt_hits": 2619,
+          "elapsed": 0.5000337999999829,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            12
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 12266,
+          "tt_hits": 2015,
+          "elapsed": 0.5000507999999968,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            14,
+            7
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 16882,
+          "tt_hits": 2633,
+          "elapsed": 0.5000597000000084,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            13
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 12559,
+          "tt_hits": 2040,
+          "elapsed": 0.5000428999999826,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            13
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 17231,
+          "tt_hits": 2640,
+          "elapsed": 0.5000708000000031,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            13,
+            9
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 12481,
+          "tt_hits": 2034,
+          "elapsed": 0.500046999999995,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            14,
+            6
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 17452,
+          "tt_hits": 2651,
+          "elapsed": 0.5000381000000118,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            1
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 12559,
+          "tt_hits": 2040,
+          "elapsed": 0.5000617999999974,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            14
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 17828,
+          "tt_hits": 2688,
+          "elapsed": 0.5000337000000172,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            12,
+            11
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 12986,
+          "tt_hits": 2111,
+          "elapsed": 0.5000543000000164,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            11
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 18398,
+          "tt_hits": 2697,
+          "elapsed": 0.5000619999999856,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            13
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 13136,
+          "tt_hits": 2150,
+          "elapsed": 0.5000467000000128,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            0
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 18720,
+          "tt_hits": 2708,
+          "elapsed": 0.5001800999999944,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            11,
+            13
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 13148,
+          "tt_hits": 2150,
+          "elapsed": 0.5000421000000017,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            12,
+            1
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 17598,
+          "tt_hits": 2666,
+          "elapsed": 0.5000627999999949,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            13,
+            2
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 14307,
+          "tt_hits": 2448,
+          "elapsed": 0.5000509999999849,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            13,
+            12
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 21035,
+          "tt_hits": 2864,
+          "elapsed": 0.5000412999999924,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            14,
+            3
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 16055,
+          "tt_hits": 2619,
+          "elapsed": 0.500055500000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            1
+          ],
+          "player": -1,
+          "depth": 6,
+          "nodes": 22121,
+          "tt_hits": 3199,
+          "elapsed": 0.5000340999999935,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            1,
+            13
+          ],
+          "player": 1,
+          "depth": 6,
+          "nodes": 17074,
+          "tt_hits": 2567,
+          "elapsed": 0.5000335999999947,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            0
+          ],
+          "player": -1,
+          "depth": 7,
+          "nodes": 24172,
+          "tt_hits": 3525,
+          "elapsed": 0.5000340999999935,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            12,
+            0
+          ],
+          "player": 1,
+          "depth": 7,
+          "nodes": 18777,
+          "tt_hits": 2923,
+          "elapsed": 0.5000420000000076,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            12,
+            14
+          ],
+          "player": -1,
+          "depth": 7,
+          "nodes": 27277,
+          "tt_hits": 5750,
+          "elapsed": 0.5001258000000064,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            13,
+            1
+          ],
+          "player": 1,
+          "depth": 7,
+          "nodes": 22283,
+          "tt_hits": 5172,
+          "elapsed": 0.5000262999999734,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            13,
+            13
+          ],
+          "player": -1,
+          "depth": 8,
+          "nodes": 31483,
+          "tt_hits": 8577,
+          "elapsed": 0.5000324000000091,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            14,
+            2
+          ],
+          "player": 1,
+          "depth": 9,
+          "nodes": 27107,
+          "tt_hits": 7814,
+          "elapsed": 0.5000300000000095,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            14,
+            12
+          ],
+          "player": -1,
+          "depth": 10,
+          "nodes": 23436,
+          "tt_hits": 7702,
+          "elapsed": 0.3339220999999952,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            0,
+            1
+          ],
+          "player": 1,
+          "depth": 10,
+          "nodes": 14958,
+          "tt_hits": 4830,
+          "elapsed": 0.24378350000000637,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            0,
+            13
+          ],
+          "player": -1,
+          "depth": 10,
+          "nodes": 9198,
+          "tt_hits": 2883,
+          "elapsed": 0.12466850000001273,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            1,
+            0
+          ],
+          "player": 1,
+          "depth": 10,
+          "nodes": 5389,
+          "tt_hits": 1575,
+          "elapsed": 0.08043530000000487,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            14
+          ],
+          "player": -1,
+          "depth": 10,
+          "nodes": 3061,
+          "tt_hits": 827,
+          "elapsed": 0.04306819999999334,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            13,
+            0
+          ],
+          "player": 1,
+          "depth": 10,
+          "nodes": 1676,
+          "tt_hits": 381,
+          "elapsed": 0.02445209999999065,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            13,
+            14
+          ],
+          "player": -1,
+          "depth": 10,
+          "nodes": 896,
+          "tt_hits": 176,
+          "elapsed": 0.013111299999991388,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            14,
+            1
+          ],
+          "player": 1,
+          "depth": 10,
+          "nodes": 456,
+          "tt_hits": 60,
+          "elapsed": 0.006304800000009436,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            14,
+            13
+          ],
+          "player": -1,
+          "depth": 10,
+          "nodes": 223,
+          "tt_hits": 21,
+          "elapsed": 0.004902500000014243,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            0,
+            0
+          ],
+          "player": 1,
+          "depth": 10,
+          "nodes": 98,
+          "tt_hits": 0,
+          "elapsed": 0.001739000000014812,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            0,
+            14
+          ],
+          "player": -1,
+          "depth": 10,
+          "nodes": 38,
+          "tt_hits": 0,
+          "elapsed": 0.002166200000004892,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            14,
+            14
+          ],
+          "player": 1,
+          "depth": 10,
+          "nodes": 10,
+          "tt_hits": 0,
+          "elapsed": 0.0007547000000158732,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ],
+      "winner": 0,
+      "outcome": "draw"
+    },
+    {
+      "pair": 3,
+      "v3_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            6,
+            8
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 3210,
+          "tt_hits": 23,
+          "elapsed": 0.5000854999999831,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            6
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6361,
+          "tt_hits": 19,
+          "elapsed": 0.500069400000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            9
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3293,
+          "tt_hits": 1,
+          "elapsed": 0.5001321999999959,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            8
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6702,
+          "tt_hits": 2,
+          "elapsed": 0.5000741000000062,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3348,
+          "tt_hits": 0,
+          "elapsed": 0.5002862999999991,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            6
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 6772,
+          "tt_hits": 0,
+          "elapsed": 0.5002101000000039,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            10
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3417,
+          "tt_hits": 0,
+          "elapsed": 0.5001626000000101,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            11
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 7252,
+          "tt_hits": 0,
+          "elapsed": 0.5002320000000111,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            6
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 3584,
+          "tt_hits": 0,
+          "elapsed": 0.5002185999999824,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            5
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 6988,
+          "tt_hits": 0,
+          "elapsed": 0.500098400000013,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            7
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 3589,
+          "tt_hits": 0,
+          "elapsed": 0.5001067999999975,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            4
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 1278,
+          "tt_hits": 0,
+          "elapsed": 0.08854189999999562,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            5
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 122,
+          "tt_hits": 0,
+          "elapsed": 0.018578700000006165,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            6
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 505,
+          "tt_hits": 0,
+          "elapsed": 0.03673989999998639,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            6
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 1,
+          "tt_hits": 0,
+          "elapsed": 0.002430099999997992,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            3
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0014531999999860545,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            2
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002135100000003831,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            7
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.001361399999979085,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        }
+      ],
+      "winner": 1,
+      "outcome": "win"
+    },
+    {
+      "pair": 3,
+      "v3_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            6,
+            8
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6594,
+          "tt_hits": 34,
+          "elapsed": 0.50009510000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            6
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3194,
+          "tt_hits": 5,
+          "elapsed": 0.500086600000003,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            9
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6660,
+          "tt_hits": 1,
+          "elapsed": 0.5001328000000171,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            8
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3355,
+          "tt_hits": 0,
+          "elapsed": 0.5001905000000022,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6933,
+          "tt_hits": 0,
+          "elapsed": 0.5000954999999863,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            6
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3534,
+          "tt_hits": 0,
+          "elapsed": 0.5001048999999966,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6708,
+          "tt_hits": 0,
+          "elapsed": 0.5002244000000076,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            7
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3470,
+          "tt_hits": 0,
+          "elapsed": 0.5001168000000007,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            10
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 6955,
+          "tt_hits": 0,
+          "elapsed": 0.5001281999999776,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            11
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3524,
+          "tt_hits": 0,
+          "elapsed": 0.5002017000000194,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            5
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 7256,
+          "tt_hits": 0,
+          "elapsed": 0.5001354000000049,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            9
+          ],
+          "player": 1,
+          "depth": 0,
+          "nodes": 3585,
+          "tt_hits": 0,
+          "elapsed": 0.5001593000000071,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            10
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 2034,
+          "tt_hits": 0,
+          "elapsed": 0.13770650000000728,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 2302,
+          "tt_hits": 0,
+          "elapsed": 0.3137780999999791,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            10
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 20,
+          "tt_hits": 0,
+          "elapsed": 0.003176899999999705,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            5
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0020925000000033833,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0013657000000080188,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            9
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0022018999999886546,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ],
+      "winner": 1,
+      "outcome": "loss"
+    },
+    {
+      "pair": 4,
+      "v3_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            8,
+            9
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3327,
+          "tt_hits": 9,
+          "elapsed": 0.5001819999999952,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            6
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 6866,
+          "tt_hits": 38,
+          "elapsed": 0.5000192999999911,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            10
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3421,
+          "tt_hits": 0,
+          "elapsed": 0.5001597000000118,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            11
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 7006,
+          "tt_hits": 2,
+          "elapsed": 0.5001503000000014,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            8
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3466,
+          "tt_hits": 0,
+          "elapsed": 0.5001588000000083,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            8
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6815,
+          "tt_hits": 0,
+          "elapsed": 0.5002668999999855,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            9
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3161,
+          "tt_hits": 0,
+          "elapsed": 0.5001809999999978,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            7
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 6947,
+          "tt_hits": 0,
+          "elapsed": 0.5001224999999749,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            9
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3525,
+          "tt_hits": 0,
+          "elapsed": 0.500230600000009,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            6
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6897,
+          "tt_hits": 1,
+          "elapsed": 0.500060000000019,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3555,
+          "tt_hits": 0,
+          "elapsed": 0.50007260000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            8
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7089,
+          "tt_hits": 0,
+          "elapsed": 0.5001661000000013,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3662,
+          "tt_hits": 0,
+          "elapsed": 0.5001696000000209,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6667,
+          "tt_hits": 0,
+          "elapsed": 0.5001040999999873,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            5
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 3771,
+          "tt_hits": 0,
+          "elapsed": 0.5000933000000032,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            8
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7326,
+          "tt_hits": 0,
+          "elapsed": 0.500107799999995,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            11
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3805,
+          "tt_hits": 0,
+          "elapsed": 0.500201699999991,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            10
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 1760,
+          "tt_hits": 0,
+          "elapsed": 0.12402069999998844,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 892,
+          "tt_hits": 0,
+          "elapsed": 0.12124500000001603,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            3
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 619,
+          "tt_hits": 0,
+          "elapsed": 0.04399650000001998,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            5
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 684,
+          "tt_hits": 0,
+          "elapsed": 0.09237580000001344,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            7
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 1132,
+          "tt_hits": 0,
+          "elapsed": 0.07755849999998077,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            7
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 139,
+          "tt_hits": 0,
+          "elapsed": 0.02066279999999665,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            6
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 142,
+          "tt_hits": 0,
+          "elapsed": 0.011339999999989914,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            5
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 1,
+          "tt_hits": 0,
+          "elapsed": 0.002263199999987364,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            5
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0017340999999930773,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002103599999998096,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            9
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0014189000000044416,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        }
+      ],
+      "winner": 1,
+      "outcome": "win"
+    },
+    {
+      "pair": 4,
+      "v3_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            7,
+            8
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6849,
+          "tt_hits": 18,
+          "elapsed": 0.5001311999999984,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            5
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3383,
+          "tt_hits": 0,
+          "elapsed": 0.5002537999999959,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            8
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 6878,
+          "tt_hits": 0,
+          "elapsed": 0.5002919000000077,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            8
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3451,
+          "tt_hits": 0,
+          "elapsed": 0.5002206999999999,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            9
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7074,
+          "tt_hits": 0,
+          "elapsed": 0.5001171000000113,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            4
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3594,
+          "tt_hits": 0,
+          "elapsed": 0.5001277000000073,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            3
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6963,
+          "tt_hits": 0,
+          "elapsed": 0.5002158000000065,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            6
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3553,
+          "tt_hits": 0,
+          "elapsed": 0.5001108999999815,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            10
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 6900,
+          "tt_hits": 0,
+          "elapsed": 0.5000456000000213,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            11
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3582,
+          "tt_hits": 0,
+          "elapsed": 0.500112200000018,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            10
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 6705,
+          "tt_hits": 0,
+          "elapsed": 0.5001129000000049,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            7
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 1091,
+          "tt_hits": 0,
+          "elapsed": 0.16421439999999166,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            10
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 4221,
+          "tt_hits": 0,
+          "elapsed": 0.31846120000000155,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            10
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 280,
+          "tt_hits": 0,
+          "elapsed": 0.046756200000004355,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            8
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 1367,
+          "tt_hits": 0,
+          "elapsed": 0.11441050000001951,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 1,
+          "tt_hits": 0,
+          "elapsed": 0.002640400000018417,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            11
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0016330999999922824,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            12
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.002297499999997399,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            7
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.001816200000007484,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        }
+      ],
+      "winner": -1,
+      "outcome": "win"
+    },
+    {
+      "pair": 5,
+      "v3_color": 1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            7,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 2741,
+          "tt_hits": 9,
+          "elapsed": 0.5001446999999928,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            6
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 6172,
+          "tt_hits": 19,
+          "elapsed": 0.5001013000000114,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            7
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3344,
+          "tt_hits": 5,
+          "elapsed": 0.5001064999999869,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            6
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6909,
+          "tt_hits": 1,
+          "elapsed": 0.5000923000000057,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            7
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 3397,
+          "tt_hits": 0,
+          "elapsed": 0.5001850000000161,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            8
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 6953,
+          "tt_hits": 0,
+          "elapsed": 0.500185799999997,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            8
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3601,
+          "tt_hits": 0,
+          "elapsed": 0.5002396000000147,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            5
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 7074,
+          "tt_hits": 0,
+          "elapsed": 0.5001387000000079,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            8
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3602,
+          "tt_hits": 0,
+          "elapsed": 0.500206999999989,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            5
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 7271,
+          "tt_hits": 0,
+          "elapsed": 0.5001520000000141,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            5
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 3627,
+          "tt_hits": 0,
+          "elapsed": 0.5002038000000084,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            7
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 7195,
+          "tt_hits": 0,
+          "elapsed": 0.5001599999999939,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            9
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 3677,
+          "tt_hits": 0,
+          "elapsed": 0.5002000000000066,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            4
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 2446,
+          "tt_hits": 0,
+          "elapsed": 0.1663065000000188,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            10
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 1346,
+          "tt_hits": 0,
+          "elapsed": 0.17521439999998734,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            9
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 221,
+          "tt_hits": 0,
+          "elapsed": 0.01569980000002147,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            9
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 224,
+          "tt_hits": 0,
+          "elapsed": 0.030427799999984018,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            11,
+            10
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 51,
+          "tt_hits": 0,
+          "elapsed": 0.004762899999974479,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 54,
+          "tt_hits": 0,
+          "elapsed": 0.009244699999982231,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            3
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 17,
+          "tt_hits": 0,
+          "elapsed": 0.0026268999999956577,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            6
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 20,
+          "tt_hits": 0,
+          "elapsed": 0.0047253999999838925,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            3
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0014240000000143027,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            2
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0021203999999954704,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            7
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0014176999999904183,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        }
+      ],
+      "winner": 1,
+      "outcome": "win"
+    },
+    {
+      "pair": 5,
+      "v3_color": -1,
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "moves": [
+        {
+          "move": [
+            7,
+            6
+          ],
+          "player": -1,
+          "depth": 5,
+          "nodes": 6684,
+          "tt_hits": 31,
+          "elapsed": 0.5000694999999951,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            6
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3306,
+          "tt_hits": 17,
+          "elapsed": 0.5002428999999893,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            7
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6555,
+          "tt_hits": 49,
+          "elapsed": 0.5001292999999976,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            8
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3419,
+          "tt_hits": 0,
+          "elapsed": 0.500101299999983,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            8
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6864,
+          "tt_hits": 12,
+          "elapsed": 0.5001417000000004,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            9
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3577,
+          "tt_hits": 0,
+          "elapsed": 0.5001123999999777,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            9
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 6464,
+          "tt_hits": 0,
+          "elapsed": 0.5001546000000019,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            7
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3552,
+          "tt_hits": 3,
+          "elapsed": 0.5001595999999893,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            6
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6929,
+          "tt_hits": 20,
+          "elapsed": 0.5000705999999866,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            6
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3612,
+          "tt_hits": 0,
+          "elapsed": 0.5001296000000082,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            7
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 6914,
+          "tt_hits": 3,
+          "elapsed": 0.5001209999999787,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            4
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3626,
+          "tt_hits": 0,
+          "elapsed": 0.500131099999976,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            5
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6860,
+          "tt_hits": 2,
+          "elapsed": 0.5000911999999857,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            4
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3669,
+          "tt_hits": 0,
+          "elapsed": 0.5001747999999964,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            9,
+            8
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7023,
+          "tt_hits": 5,
+          "elapsed": 0.5001211000000012,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            9
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3704,
+          "tt_hits": 1,
+          "elapsed": 0.500146199999989,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            9
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 6969,
+          "tt_hits": 31,
+          "elapsed": 0.5001014000000055,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            8
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 3709,
+          "tt_hits": 1,
+          "elapsed": 0.5002092999999945,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            7,
+            10
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7005,
+          "tt_hits": 1,
+          "elapsed": 0.5002461999999923,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3755,
+          "tt_hits": 0,
+          "elapsed": 0.5001324000000125,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            9
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7331,
+          "tt_hits": 0,
+          "elapsed": 0.5001067000000035,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            7
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3927,
+          "tt_hits": 0,
+          "elapsed": 0.5002095000000111,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            11
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7274,
+          "tt_hits": 0,
+          "elapsed": 0.5001308000000222,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            12
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3882,
+          "tt_hits": 0,
+          "elapsed": 0.5001970999999799,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            11
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7370,
+          "tt_hits": 0,
+          "elapsed": 0.5001125000000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            12
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 3886,
+          "tt_hits": 0,
+          "elapsed": 0.5002157999999781,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            10
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7449,
+          "tt_hits": 0,
+          "elapsed": 0.500130200000001,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            4
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4181,
+          "tt_hits": 0,
+          "elapsed": 0.5001800999999944,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            5
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7751,
+          "tt_hits": 0,
+          "elapsed": 0.5001405000000148,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            12
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4179,
+          "tt_hits": 0,
+          "elapsed": 0.5000874000000124,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            11
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 7576,
+          "tt_hits": 0,
+          "elapsed": 0.5001668000000166,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 4234,
+          "tt_hits": 0,
+          "elapsed": 0.5002020999999957,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            11
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 7901,
+          "tt_hits": 0,
+          "elapsed": 0.5001204000000143,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            7,
+            11
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4354,
+          "tt_hits": 0,
+          "elapsed": 0.5001400999999817,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            11
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 8085,
+          "tt_hits": 0,
+          "elapsed": 0.500138800000002,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            2,
+            11
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4461,
+          "tt_hits": 0,
+          "elapsed": 0.5001153999999985,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            12
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 8054,
+          "tt_hits": 0,
+          "elapsed": 0.5001330999999993,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            2,
+            13
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4547,
+          "tt_hits": 0,
+          "elapsed": 0.5001726000000133,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            10
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 8134,
+          "tt_hits": 0,
+          "elapsed": 0.5000791999999876,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            4,
+            10
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 4590,
+          "tt_hits": 0,
+          "elapsed": 0.500099299999988,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            13
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 8636,
+          "tt_hits": 0,
+          "elapsed": 0.5000981999999965,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            10
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 4855,
+          "tt_hits": 0,
+          "elapsed": 0.5001384999999914,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            12
+          ],
+          "player": -1,
+          "depth": 2,
+          "nodes": 8440,
+          "tt_hits": 0,
+          "elapsed": 0.5003162000000145,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            6,
+            13
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4614,
+          "tt_hits": 0,
+          "elapsed": 0.5002511999999797,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            4,
+            12
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7204,
+          "tt_hits": 1,
+          "elapsed": 0.5001656999999966,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            2,
+            14
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4754,
+          "tt_hits": 2,
+          "elapsed": 0.5001689000000056,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            10
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 7776,
+          "tt_hits": 4,
+          "elapsed": 0.5001862000000017,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            1,
+            9
+          ],
+          "player": 1,
+          "depth": 3,
+          "nodes": 4603,
+          "tt_hits": 0,
+          "elapsed": 0.500099299999988,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            4
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 7680,
+          "tt_hits": 0,
+          "elapsed": 0.5000957000000028,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            10,
+            8
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 4509,
+          "tt_hits": 0,
+          "elapsed": 0.5000969999999825,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            6,
+            14
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 8428,
+          "tt_hits": 0,
+          "elapsed": 0.5001398999999935,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            5,
+            13
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4510,
+          "tt_hits": 0,
+          "elapsed": 0.5001977000000011,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            7
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 8027,
+          "tt_hits": 0,
+          "elapsed": 0.5001856000000089,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            8
+          ],
+          "player": 1,
+          "depth": 5,
+          "nodes": 4603,
+          "tt_hits": 0,
+          "elapsed": 0.5000826000000131,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            10
+          ],
+          "player": -1,
+          "depth": 4,
+          "nodes": 8124,
+          "tt_hits": 0,
+          "elapsed": 0.5001434000000131,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            9,
+            10
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 4755,
+          "tt_hits": 0,
+          "elapsed": 0.5001365999999905,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            8,
+            13
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 8606,
+          "tt_hits": 0,
+          "elapsed": 0.5000912000000142,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            8,
+            12
+          ],
+          "player": 1,
+          "depth": 4,
+          "nodes": 3335,
+          "tt_hits": 0,
+          "elapsed": 0.37189359999999283,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            10,
+            10
+          ],
+          "player": -1,
+          "depth": 3,
+          "nodes": 3231,
+          "tt_hits": 0,
+          "elapsed": 0.20746389999999337,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            7
+          ],
+          "player": 1,
+          "depth": 2,
+          "nodes": 3281,
+          "tt_hits": 0,
+          "elapsed": 0.36845579999999245,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            2,
+            8
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 1085,
+          "tt_hits": 0,
+          "elapsed": 0.07206099999999083,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            2,
+            6
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 2954,
+          "tt_hits": 0,
+          "elapsed": 0.3133368999999959,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            1,
+            5
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 343,
+          "tt_hits": 0,
+          "elapsed": 0.02459669999998937,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            5
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 3000,
+          "tt_hits": 0,
+          "elapsed": 0.32128099999999904,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            5,
+            3
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 20,
+          "tt_hits": 0,
+          "elapsed": 0.0032545999999911146,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            6
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0021717000000194275,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        },
+        {
+          "move": [
+            3,
+            4
+          ],
+          "player": -1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0015458999999964362,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10,
+          "symmetry_pruned": 0
+        },
+        {
+          "move": [
+            3,
+            9
+          ],
+          "player": 1,
+          "depth": 1,
+          "nodes": 0,
+          "tt_hits": 0,
+          "elapsed": 0.0017741000000057738,
+          "cancelled": false,
+          "cache_hit": false,
+          "target_depth": 10
+        }
+      ],
+      "winner": 1,
+      "outcome": "loss"
+    }
+  ],
+  "fixed_depth": [
+    {
+      "opening": [
+        [
+          7,
+          7
+        ]
+      ],
+      "seconds": {
+        "v2": 0.1552806,
+        "v3": 0.001448300000000069
+      },
+      "nodes": {
+        "v2": 924,
+        "v3": 0
+      }
+    },
+    {
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "seconds": {
+        "v2": 0.12248380000000003,
+        "v3": 0.06398689999999996
+      },
+      "nodes": {
+        "v2": 756,
+        "v3": 756
+      }
+    },
+    {
+      "opening": [
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "seconds": {
+        "v2": 0.7849506000000002,
+        "v3": 0.38309379999999926
+      },
+      "nodes": {
+        "v2": 5400,
+        "v3": 5400
+      }
+    }
+  ],
+  "hashes": {
+    "engine.py": "366c6e78ed7053ab987a902f2858e22fb493acc9bef7cee9097579ae96523cff",
+    "benchmarks/engine_v2.py": "1b85c5cb43ff52f47b4e550b3e226bb39a4e48acd3113241902c4d1e03f4b078"
+  },
+  "summary": {
+    "win": 5,
+    "draw": 1,
+    "loss": 6
+  }
+}

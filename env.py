@@ -37,14 +37,12 @@ class GomokuEnv:
             'win_rate_before_move': win_rate_estimation
         })
         
-        if not np.any(self.board == 0):
-            self.game_over = True
-            self.winner = 0
-            return True
-
         if self._check_win_numpy(x, y, self.current_player):
             self.game_over = True
             self.winner = self.current_player
+        elif not np.any(self.board == 0):
+            self.game_over = True
+            self.winner = 0
         else:
             self.current_player *= -1
                 
@@ -65,12 +63,12 @@ class GomokuEnv:
                 return True
         return False
 
-    def undo(self):
+    def undo(self, steps=2):
         """
         【时间回溯引擎】回滚一整个回合（剥离人类的恶手和 AI 的回应）
         """
-        if len(self.history_log) >= 2:
-            self.history_log = self.history_log[:-2]
+        if self.history_log and steps > 0:
+            self.history_log = self.history_log[:-steps]
             
             self.board = np.zeros((self.board_size, self.board_size), dtype=np.int8)
             self.current_player = 1

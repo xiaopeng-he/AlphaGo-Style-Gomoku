@@ -1,0 +1,32 @@
+五子棋 · 对弈工作台 3.0.0
+
+适用于 Windows 10 / 11 的 64 位电脑。
+
+1. 将整个 ZIP 完整解压到一个文件夹。
+2. 双击 AlphaGoStyleGomoku.exe，无需安装 Python 或其他依赖。
+3. 默认玩家执黑先行，电脑执白；点击棋盘交点即可落子。
+4. 可切换电脑黑/白和快速、标准、竞技档位。首次体验建议选择快速档。
+
+请保留 EXE 旁的 _internal 文件夹，不要只复制 EXE。
+
+常用操作：
+  Backspace：悔棋
+  N：新对局
+  空格：暂停/继续 AI 自对弈
+  Esc：取消确认；对局中退出
+
+棋谱与自对弈缓存保存在：
+  %LOCALAPPDATA%\AlphaGoStyleGomoku
+可以把此路径粘贴到资源管理器地址栏中打开。
+升级时解压新版本即可，原有数据保留。
+
+规则：15×15 自由五子棋，黑先，五连或长连获胜，无禁手。
+优势指数是棋形评估参考值，并非经过校准的胜率。
+
+项目与最新版下载：
+https://github.com/xiaopeng-he/AlphaGo-Style-Gomoku
+https://github.com/xiaopeng-he/AlphaGo-Style-Gomoku/releases/latest
+
+作者：xiaopeng_he
+源代码按 MIT 许可开放，见 LICENSE.txt。
+第三方许可见 licenses 文件夹。
