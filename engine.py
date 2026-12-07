@@ -13,7 +13,7 @@
 # 本系统架构受版权保护。保留原作者署名权，禁止恶意抹除或篡改核心版权信息。
 # ==============================================================================
 
-"""Timed freestyle Gomoku search. No GUI calls are made by the engine."""
+"""Timed Gomoku search. No GUI calls are made by the engine."""
 import functools
 import json
 import math
@@ -22,9 +22,11 @@ from pathlib import Path
 import random
 import threading
 import time
+from typing import NamedTuple
 
 import numpy as np
 from app_paths import data_directory
+from env import FREESTYLE, RENJU, TARAGUCHI_RADII, renju_forbidden, move_result
 
 ENGINE_VERSION = 3
 MEMORY_FILE = str(data_directory(__file__) / "brain_memory_v3.json")
@@ -175,8 +177,11 @@ def _symmetries(size):
 
 class Position:
     """Incrementally update only the four lines touched by a move."""
-    def __init__(self, board):
+    def __init__(self, board, rules=FREESTYLE):
         self.size = board.shape[0]
+        self.rules = rules
+        self.renju_board = board.copy() if rules == RENJU else None
+        self.forbidden = {}
         self.cells = [int(value) for value in board.flat]
         (self.lines, self.memberships, self.windows, self.affected,
          self.neighbors, self.zobrist) = _geometry(self.size)
@@ -230,6 +235,8 @@ class Position:
         assert self.cells[sq] == 0
         saved_lines = [(idx, self.line_scores[idx]) for idx in self.memberships[sq]]
         self.cells[sq] = player
+        if self.renju_board is not None:
+            self.renju_board[divmod(sq, self.size)] = player
         self.count += 1
         self.hash ^= self.zobrist[sq][0 if player == 1 else 1]
         for other in self.neighbors[sq]:
@@ -259,6 +266,8 @@ class Position:
     def pop(self, saved):
         sq, player, saved_lines, saved_features, saved_points, saved_codes = saved
         self.cells[sq] = 0
+        if self.renju_board is not None:
+            self.renju_board[divmod(sq, self.size)] = 0
         self.count -= 1
         self.hash ^= self.zobrist[sq][0 if player == 1 else 1]
         for other in self.neighbors[sq]:
@@ -278,22 +287,52 @@ class Position:
             return [(self.size // 2) * self.size + self.size // 2]
         return [sq for sq, value in enumerate(self.cells) if not value and self.near[sq]]
 
-    def ordered(self, player, limit=16, preferred=None):
+    def key(self, player):
+        return self.rules, self.hash, player
+
+    def allowed(self, sq, player):
+        if player != 1 or self.renju_board is None:
+            return True
+        key = (self.hash, sq)
+        if key not in self.forbidden:
+            if len(self.forbidden) >= 20_000:
+                self.forbidden.clear()
+            self.forbidden[key] = renju_forbidden(self.renju_board, *divmod(sq, self.size)) is None
+        return self.forbidden[key]
+
+    def wins(self, sq, player):
+        if not self.points[0 if player == 1 else 1][sq][1]:
+            return False
+        if player == 1 and self.renju_board is not None:
+            x, y = divmod(sq, self.size)
+            winner, _ = move_result(self.renju_board, x, y, player, RENJU, check_full_board=False)
+            return winner == player
+        return True
+
+    def ordered(self, player, limit=16, preferred=None, policy=None):
         side = 0 if player == 1 else 1
         own, opp = self.points[side], self.points[1 - side]
         candidates = self.candidates()
-        wins = [sq for sq in candidates if own[sq][1]]
+        wins = [sq for sq in candidates if self.wins(sq, player)]
         if wins:
             return sorted(wins), "win"
-        blocks = [sq for sq in candidates if opp[sq][1]]
+        blocks = [sq for sq in candidates if self.wins(sq, -player)]
         if blocks:
-            return sorted(blocks), "block" if len(blocks) == 1 else "loss"
-        forks = [sq for sq in candidates if own[sq][2] >= 2]
+            legal_blocks = [sq for sq in blocks if self.allowed(sq, player)]
+            if legal_blocks:
+                return sorted(legal_blocks), "block" if len(blocks) == 1 else "loss"
+            legal_moves = [sq for sq in candidates if self.allowed(sq, player)]
+            return legal_moves[:limit], "loss"
+        forks = [sq for sq in candidates if own[sq][2] >= 2] if self.rules == FREESTYLE else []
         if forks:
             return sorted(forks), "fork"
         center = (self.size - 1) / 2
+        candidates = [sq for sq in candidates if self.allowed(sq, player)]
+        if not candidates and self.count and self.count < len(self.cells):
+            candidates = [sq for sq, stone in enumerate(self.cells) if not stone and self.allowed(sq, player)]
         candidates.sort(key=lambda sq: (
-            sq == preferred, own[sq][0] + opp[sq][0] * 1.1,
+            sq == preferred, float(policy[sq]) if policy is not None else 0.0,
+            own[sq][0] + opp[sq][0] * 1.1,
             -abs(sq // self.size - center) - abs(sq % self.size - center), -sq), reverse=True)
         # Never drop forcing moves just because they fall outside the quiet width.
         forcing = [sq for sq in candidates if own[sq][2] or opp[sq][2]]
@@ -309,6 +348,85 @@ class Position:
                 unique.append(sq)
                 seen.update(mapping[sq] for mapping in symmetries)
         return unique
+
+
+def center_opening_policy(mask, size):
+    points = np.flatnonzero(mask)
+    x, y = np.divmod(points, size)
+    distance = np.maximum(abs(x - size // 2), abs(y - size // 2))
+    weight = np.exp(-0.7 * distance)
+    policy = np.zeros(size * size, dtype=np.float64)
+    policy[points] = weight / weight.sum()
+    return policy
+
+
+def sample_renju_opening_action(game, rng, offer_rate=0.15):
+    """Sample one legal Taraguchi-10 action for the seat currently deciding."""
+    size = game.board_size
+    if game.phase == 'fifth' and rng.random() < offer_rate:
+        empty = np.flatnonzero(game.board.reshape(-1) == 0)
+        position = Position(game.board, RENJU)
+        moves = position.unique_moves(rng.permutation(empty).tolist())[:10]
+        return {'kind': 'offer', 'moves': [divmod(point, size) for point in moves]}
+    if game.phase in ('swap', 'fifth'):
+        return {'kind': 'swap', 'swap': bool(rng.integers(2))}
+    if game.phase == 'select':
+        return {'kind': 'select', 'move': game.offered_moves[int(rng.integers(len(game.offered_moves)))]}
+    mask = np.fromiter((game.can_place(*divmod(point, size)) for point in range(size * size)),
+                       dtype=bool, count=size * size)
+    point = int(rng.choice(size * size, p=center_opening_policy(mask, size)))
+    return {'kind': 'move', 'move': divmod(point, size)}
+
+
+def white_sixth_candidates(game, rng):
+    """Keep the usual sampled sixth move first, then sample seven alternatives."""
+    if not (game.rules == RENJU and game.phase == 'place' and len(game.history_log) == 5
+            and game.current_player == -1 and game.actor == game.seat_for_color(-1)):
+        raise ValueError('Expected White to place the sixth stone after the final opening decision.')
+    return white_sixth_candidates_from_board(game.board, rng)
+
+
+def white_sixth_candidates_from_board(board, rng):
+    remaining = (board == 0).ravel()
+    size = len(board)
+    first = int(rng.choice(remaining.size, p=center_opening_policy(remaining, size)))
+    remaining[first] = False
+    extra = rng.choice(remaining.size, size=7, replace=False, p=center_opening_policy(remaining, size))
+    return [divmod(int(point), size) for point in (first, *extra)]
+
+
+def white_sixth_scores(board, moves, model):
+    """Evaluate regular six-stone positions from the next player's (Black's) view."""
+    boards = np.repeat(board[None, :, :], len(moves), axis=0)
+    for child, move in zip(boards, moves):
+        child[move] = -1
+    masks = np.stack([legal_move_mask(child, 1, RENJU) for child in boards])
+    _, wdl = model.predict_batch(boards, np.ones(len(moves), dtype=int), masks, np.asarray(moves))
+    wdl = np.asarray(wdl)
+    return wdl[:, 2] + 0.5 * wdl[:, 1]
+
+
+def rank_white_sixth(board, moves, model):
+    return moves[int(np.argmax(white_sixth_scores(board, moves, model)))]
+
+
+def renju_swap_placement_mask(board, stage):
+    """Legal placements by the acting color after retaining it in the ordinary branch."""
+    if not 1 <= stage <= len(TARAGUCHI_RADII):
+        raise ValueError('A swap decision needs one through five stones.')
+    mask = np.asarray(board) == 0
+    if stage < len(TARAGUCHI_RADII):
+        distance = np.abs(np.arange(len(board)) - len(board) // 2)
+        allowed = distance <= TARAGUCHI_RADII[stage]
+        mask &= allowed[:, None] & allowed[None, :]
+    return mask.ravel()
+
+
+def rank_renju_swap(board, stage, color, last_move, model):
+    """Compare keep and swap for the same physical seat using mover-relative WDL."""
+    mask = renju_swap_placement_mask(board, stage)
+    _, (win, draw, loss) = model.predict(board, color, mask, last_move)
+    return loss + 0.5 * draw > win + 0.5 * draw
 
 
 class SearchStopped(Exception):
@@ -336,7 +454,7 @@ class Search:
         pos = self.position
         if pos.count == len(pos.cells):
             return 0
-        key = (pos.hash, player)
+        key = pos.key(player)
         entry = self.table.get(key) if depth > 0 else None
         alpha_original = alpha
         preferred = entry[3] if entry else None
@@ -356,14 +474,14 @@ class Search:
             if alpha >= beta:
                 return value
         moves, kind = pos.ordered(player, 12 if depth >= 3 else 16, preferred)
-        if not moves:
-            return 0
         if kind == "win":
             return MATE - ply - 1
         if kind == "loss":
             return -MATE + ply + 2
         if kind == "fork":
             return MATE - ply - 3
+        if not moves:
+            return 0
         if depth <= 0:
             stand_pat = max(-MATE // 4, min(MATE // 4, pos.total * player))
             if extension <= 0:
@@ -428,15 +546,15 @@ class Search:
         path, saved = [], []
         try:
             for _ in range(min(depth, 8)):
-                if pos.cells[sq]:
+                if pos.cells[sq] or not pos.allowed(sq, player):
                     break
-                won = pos.points[0 if player == 1 else 1][sq][1]
+                won = pos.wins(sq, player)
                 path.append(divmod(sq, pos.size))
                 saved.append(pos.push(sq, player))
                 if won:
                     break
                 player = -player
-                entry = self.table.get((pos.hash, player))
+                entry = self.table.get(pos.key(player))
                 if not entry or entry[2] != "exact":
                     break
                 sq = entry[3]
@@ -462,7 +580,7 @@ def _validate_board(board, player):
     return np.array(board, dtype=np.int8, copy=True)
 
 
-def check_game_over_engine(board):
+def check_game_over_engine(board, rules=FREESTYLE):
     size = len(board)
     for x in range(size):
         for y in range(size):
@@ -472,15 +590,30 @@ def check_game_over_engine(board):
             for dx, dy in DIRECTIONS:
                 if (0 <= x + 4 * dx < size and 0 <= y + 4 * dy < size and
                         all(board[x + i * dx, y + i * dy] == player for i in range(1, 5))):
+                    if rules == RENJU and player == 1 and any(
+                            0 <= x + i * dx < size and 0 <= y + i * dy < size and
+                            board[x + i * dx, y + i * dy] == player for i in (-1, 5)):
+                        continue
                     return player
     return -2 if np.any(board == 0) else 0
 
 
 def get_alphago_analysis_live(board, max_capacity_depth, ai_color, progress_callback=None,
                              diversity_mode=False, time_limit=3.0, cancel_event=None,
-                             use_cache=True, persist=False, stats=None, transposition_table=None):
+                             use_cache=True, persist=False, stats=None, transposition_table=None,
+                             rules=FREESTYLE, policy=None, assume_in_progress=False, full_root_scores=False):
     started = time.perf_counter()
     board = _validate_board(board, ai_color)
+    if rules not in (FREESTYLE, RENJU) or (rules == RENJU and len(board) != 15):
+        raise ValueError("Unsupported Gomoku rule or board size.")
+    if policy is not None:
+        policy = np.asarray(policy).reshape(-1)
+        if policy.size != board.size or not np.isfinite(policy).all():
+            raise ValueError("Expected one finite policy score per square.")
+        use_cache = False
+    if full_root_scores:
+        # The normal move-selection cache can contain fail-low upper bounds.
+        use_cache = False
     if max_capacity_depth < 1:
         raise ValueError("Search depth must be positive.")
     if time_limit is not None and time_limit < 0:
@@ -493,7 +626,9 @@ def get_alphago_analysis_live(board, max_capacity_depth, ai_color, progress_call
     cache_hit = False
     symmetry_pruned = 0
     key = get_board_hash(board, ai_color)
-    terminal = check_game_over_engine(board) != -2
+    if rules != FREESTYLE:
+        key = f"{rules}:{key}"
+    terminal = not assume_in_progress and check_game_over_engine(board, rules) != -2
     if not terminal and not (cancel_event is not None and cancel_event.is_set()):
         if use_cache and not diversity_mode:
             with memory_lock:
@@ -510,13 +645,13 @@ def get_alphago_analysis_live(board, max_capacity_depth, ai_color, progress_call
                     except (KeyError, TypeError, ValueError, IndexError):
                         pass
         if not results:
-            pos = Position(board)
+            pos = Position(board, rules)
             remaining = None if time_limit is None else max(0, time_limit - (time.perf_counter() - started))
             if transposition_table is not None and len(transposition_table) > 80000:
                 transposition_table.clear()
             search = Search(pos, remaining, cancel_event, transposition_table)
-            moves, kind = pos.ordered(ai_color, 20)
-            if not diversity_mode:
+            moves, kind = pos.ordered(ai_color, 20, policy=policy)
+            if not diversity_mode and policy is None:
                 unique = pos.unique_moves(moves)
                 symmetry_pruned = len(moves) - len(unique)
                 moves = unique
@@ -525,7 +660,9 @@ def get_alphago_analysis_live(board, max_capacity_depth, ai_color, progress_call
                                pos.points[side][sq][0] - pos.points[1 - side][sq][0])
                        for sq in moves]
             lone_opponent = pos.count == 1 and -ai_color in pos.cells
-            if not pos.count or lone_opponent:
+            if not moves:
+                pass
+            elif policy is None and (not pos.count or lone_opponent):
                 if lone_opponent:
                     stone = pos.cells.index(-ai_color)
                     sx, sy = divmod(stone, pos.size)
@@ -541,19 +678,19 @@ def get_alphago_analysis_live(board, max_capacity_depth, ai_color, progress_call
                 results = [dict(_result(opening, 0, 1), source="opening")]
                 completed = 1
             elif kind == "win":
-                results = [_result(divmod(sq, pos.size), MATE - 1, 1) for sq in moves]
+                results = [dict(_result(divmod(sq, pos.size), MATE - 1, 1), tactic="win_now") for sq in moves]
                 completed = 1
             elif kind == "fork":
                 results = [_result(divmod(sq, pos.size), MATE - 3, 1) for sq in moves]
                 completed = 1
             elif kind == "loss":
-                results = [_result(divmod(sq, pos.size), -MATE + 2, 1) for sq in moves]
+                results = [dict(_result(divmod(sq, pos.size), -MATE + 2, 1), tactic="loss_next") for sq in moves]
                 completed = 1
             else:
                 try:
                     for depth in range(1, target + 1):
                         current = search.root(moves, depth, ai_color, progress_callback, results, target,
-                                              diversity_mode and pos.count < 8)
+                                              full_root_scores or (diversity_mode and pos.count < 8))
                         results, completed = current, depth
                         for item in results[:5]:
                             item.update(nodes=search.nodes, tt_hits=search.tt_hits,
@@ -579,10 +716,10 @@ def get_alphago_analysis_live(board, max_capacity_depth, ai_color, progress_call
                         memory_db.pop(next(iter(memory_db)))
                 if persist:
                     save_memory()
-        # Only training openings may explore near-equal, fully evaluated choices.
+        # Opening variety may break exact ties at the completed search depth.
         if diversity_mode and completed and np.count_nonzero(board) < 8 and results:
             choices = [r for r in results if r["bound"] == "exact" and
-                       results[0]["score"] - r["score"] <= 100 and abs(r["score"]) < MATE // 2]
+                       r["score"] == results[0]["score"] and abs(r["score"]) < MATE // 2]
             if len(choices) > 1:
                 selected = random.choice(choices)
                 results = [selected] + [r for r in results if r is not selected]
@@ -600,6 +737,339 @@ def get_alphago_analysis_live(board, max_capacity_depth, ai_color, progress_call
     if progress_callback:
         progress_callback(results, completed, target, None, True)
     return results
+
+
+def legal_move_mask(board, player, rules=FREESTYLE):
+    """Flat board mask for legal placements in the alternating-play phase."""
+    mask = (board == 0).ravel()
+    if rules == RENJU and player == 1:
+        for point in np.flatnonzero(mask):
+            if renju_forbidden(board, *divmod(int(point), len(board))):
+                mask[point] = False
+    return mask
+
+
+def _normalized_priors(weights):
+    total = weights.sum()
+    return weights / total if total > 0 else np.full(len(weights), 1 / len(weights))
+
+
+class _PuctNode:
+    __slots__ = ('moves', 'priors', 'visits', 'virtual', 'value_sum', 'children', 'terminal', 'horizon_value', 'pending')
+
+    def __init__(self, terminal=None):
+        self.moves = self.priors = self.visits = self.virtual = self.value_sum = None
+        self.children = {}
+        self.terminal = terminal
+        self.horizon_value = None
+        self.pending = False
+
+    def expand(self, moves, priors):
+        self.moves = moves
+        self.priors = _normalized_priors(priors)
+        self.visits = np.zeros(len(moves), dtype=np.int32)
+        self.virtual = np.zeros(len(moves), dtype=np.int32)
+        self.value_sum = np.zeros(len(moves), dtype=np.float64)
+
+    def select(self, exploration):
+        visits = self.visits + self.virtual
+        mean = (self.value_sum - self.virtual) / np.maximum(1, visits)
+        bonus = exploration * self.priors * math.sqrt(max(1, int(visits.sum()))) / (1 + visits)
+        scores = mean + bonus
+        for edge, child in self.children.items():
+            if child.pending:
+                scores[edge] = -np.inf
+        best = int(np.argmax(scores))
+        return best if np.isfinite(scores[best]) else None
+
+
+class _PuctLeaf(NamedTuple):
+    node: _PuctNode
+    board: np.ndarray
+    player: int
+    last_move: object
+    path: list
+    mask: object = None
+
+
+def _validate_prediction(weights, wdl, size):
+    weights, wdl = np.asarray(weights, dtype=np.float64), np.asarray(wdl, dtype=np.float64)
+    if (weights.shape != (size,) or wdl.shape != (3,) or
+            not np.isfinite(weights).all() or not np.isfinite(wdl).all() or
+            np.any(weights < 0) or np.any(wdl < 0) or not np.any(wdl)):
+        raise ValueError('Model must supply finite nonnegative policy and win/draw/loss probabilities.')
+    return weights, tuple(float(probability) for probability in wdl / wdl.sum())
+
+
+class _PuctSearch:
+    def __init__(self, board, player, rules, last_move, model, exploration, depth_limit=None):
+        self.board, self.player, self.rules = board, player, rules
+        self.last_move, self.model, self.exploration = last_move, model, exploration
+        self.depth_limit = depth_limit
+        self.root = _PuctNode()
+        self.max_depth = 0
+        self.forward_calls = 0
+        self.predicted_positions = 0
+
+    def evaluate(self, board, player, mask, last_move):
+        self.forward_calls += 1
+        self.predicted_positions += 1
+        weights, wdl = self.model.predict(board, player, mask, last_move)
+        return _validate_prediction(weights, wdl, board.size)
+
+    def evaluate_batch(self, leaves):
+        if len(leaves) == 1:
+            leaf = leaves[0]
+            return [self.evaluate(leaf.board, leaf.player, leaf.mask, leaf.last_move)]
+        self.forward_calls += 1
+        self.predicted_positions += len(leaves)
+        weights, wdl = self.model.predict_batch(np.stack([leaf.board for leaf in leaves]),
+                                                np.asarray([leaf.player for leaf in leaves]),
+                                                np.stack([leaf.mask for leaf in leaves]),
+                                                np.asarray([leaf.last_move or (-1, -1) for leaf in leaves]))
+        if len(weights) != len(leaves) or len(wdl) != len(leaves):
+            raise ValueError('Model batch response does not match the number of positions.')
+        return [_validate_prediction(policy, outcome, self.board.size) for policy, outcome in zip(weights, wdl)]
+
+    def leaf(self):
+        node, board, player, last_move = self.root, self.board.copy(), self.player, self.last_move
+        path = []
+        flat = board.ravel()
+        passed = False
+        while node.terminal is None:
+            if node.horizon_value is not None:
+                return _PuctLeaf(node, board, player, last_move, path)
+            if node.moves is None:
+                mask = legal_move_mask(board, player, self.rules)
+                if mask.any():
+                    return _PuctLeaf(node, board, player, last_move, path, mask)
+                if len(path) == self.depth_limit:
+                    # A forced pass would exceed the horizon and has no placement value.
+                    node.horizon_value = 0.0
+                    return _PuctLeaf(node, board, player, last_move, path)
+                # A forced pass changes the side to move and keeps the board.
+                # It never enters the model's placement head.
+                node.expand(np.array([board.size]), np.array([1.0]))
+            edge = node.select(self.exploration)
+            if edge is None:
+                return None
+            path.append((node, edge))
+            candidate = int(node.moves[edge])
+            child = node.children.get(edge)
+            is_pass = candidate == board.size
+            if child is None:
+                if is_pass:
+                    winner = 0 if passed else None
+                else:
+                    x, y = divmod(candidate, len(board))
+                    winner, _ = move_result(board, x, y, player, self.rules)
+                child = _PuctNode(None if winner is None else -winner * player)
+                node.children[edge] = child
+            if not is_pass:
+                flat[candidate] = player
+                last_move = divmod(candidate, len(board))
+            node, player, passed = child, -player, is_pass
+        return _PuctLeaf(node, board, player, last_move, path)
+
+    def backup(self, path, value):
+        self.max_depth = max(self.max_depth, len(path))
+        for node, edge in reversed(path):
+            value = -value
+            node.visits[edge] += 1
+            node.value_sum[edge] += value
+
+    def simulate(self, count, deadline, is_cancelled):
+        leaves = []
+        completed = 0
+        try:
+            while completed + len(leaves) < count and not is_cancelled() and time.perf_counter() < deadline:
+                leaf = self.leaf()
+                if leaf is None or is_cancelled():
+                    break
+                if leaf.mask is None:
+                    value = leaf.node.terminal if leaf.node.terminal is not None else leaf.node.horizon_value
+                    self.backup(leaf.path, value)
+                    completed += 1
+                else:
+                    leaf.node.pending = True
+                    for parent, edge in leaf.path:
+                        parent.virtual[edge] += 1
+                    leaves.append(leaf)
+            if not leaves or is_cancelled() or time.perf_counter() >= deadline:
+                return completed
+            predictions = self.evaluate_batch(leaves)
+            if is_cancelled():
+                return completed
+            for leaf, (weights, wdl) in zip(leaves, predictions):
+                value = wdl[0] - wdl[2]
+                if len(leaf.path) == self.depth_limit:
+                    leaf.node.horizon_value = value
+                else:
+                    moves = np.flatnonzero(leaf.mask)
+                    leaf.node.expand(moves, weights[moves])
+                self.backup(leaf.path, value)
+            return completed + len(leaves)
+        finally:
+            for leaf in leaves:
+                leaf.node.pending = False
+                for parent, edge in leaf.path:
+                    parent.virtual[edge] -= 1
+
+
+def _puct_tactics(board, player, rules, legal):
+    position = Position(board, rules)
+    nearby = position.candidates()
+    wins = [point for point in nearby if legal[point] and position.wins(point, player)]
+    if wins:
+        return np.asarray(wins), 'win_now'
+    blocks = [point for point in nearby if position.wins(point, -player)]
+    if not blocks:
+        return None, None
+    playable = np.asarray([point for point in blocks if legal[point]], dtype=np.intp)
+    if len(blocks) == 1 and len(playable) == 1:
+        return playable, 'mandatory_block'
+    return (playable if len(playable) else np.flatnonzero(legal)), 'loss_next'
+
+
+def _puct_variation(root, edge, size):
+    moves = []
+    node = root
+    while node is not None and node.visits is not None and node.visits[edge] > 0:
+        point = int(node.moves[edge])
+        if point == size * size:
+            break
+        moves.append(divmod(point, size))
+        node = node.children.get(edge)
+        if node is not None and node.visits is not None:
+            edge = int(np.argmax(node.visits))
+    return moves
+
+
+def _puct_rows(moves, size, priors, visits, values, depth, source, tactic, wdl, completed, root=None):
+    edges = sorted(range(len(moves)), key=lambda i: (-visits[i], -values[i], -priors[i], moves[i]))
+    rows = []
+    for i in edges[:5]:
+        move = divmod(int(moves[i]), size)
+        value = float(values[i])
+        score = MATE - 1 if tactic == 'win_now' else -MATE + 2 if tactic == 'loss_next' else round(20_000 * value)
+        row = _result(move, score, depth)
+        row.update(source=source, tactic=tactic, win_rate=50 * (value + 1), value=value,
+                   visits=int(visits[i]), simulations=completed, root_wdl=wdl,
+                   pv=_puct_variation(root, i, size) or [move])
+        rows.append(row)
+    return rows
+
+
+def get_neural_analysis(board, player, model, *, rules=FREESTYLE, last_move=None,
+                        time_limit=1.0, simulations=128, cancel_event=None, stats=None,
+                        progress_callback=None, use_tactics=True, exploration=1.5, batch_size=1,
+                        root_rng=None, root_noise_fraction=0.0, root_noise_alpha=0.15, max_tree_depth=None):
+    """Search with policy priors and mover-view WDL; back up W-L across turns.
+
+    Root inference is not a simulation. The optional stats dict returns the
+    full placement policy (visits normalized, or priors if no visit completes).
+    A cancelled invocation returns no rows. Time is checked between model calls.
+    Set batch_size above one to use compatible models' batched leaf prediction.
+    A positive max_tree_depth limits each path from the root in half-moves.
+    """
+    started = time.perf_counter()
+    board = _validate_board(board, player)
+    if rules not in (FREESTYLE, RENJU) or (rules == RENJU and len(board) != 15):
+        raise ValueError('Unsupported Gomoku rule or board size.')
+    if (not isinstance(simulations, (int, np.integer)) or simulations < 0 or
+            not isinstance(batch_size, (int, np.integer)) or batch_size < 1 or
+            (time_limit is not None and (not math.isfinite(time_limit) or time_limit < 0)) or
+            not math.isfinite(exploration) or exploration <= 0):
+        raise ValueError('Expected nonnegative budgets and positive exploration and batch size.')
+    if (not 0 <= root_noise_fraction <= 1 or not math.isfinite(root_noise_alpha) or root_noise_alpha <= 0 or
+            (root_noise_fraction and root_rng is None)):
+        raise ValueError('Root noise needs a seeded generator, a fraction in 0..1 and a positive alpha.')
+    if max_tree_depth is not None and (not isinstance(max_tree_depth, (int, np.integer)) or max_tree_depth < 1):
+        raise ValueError('Neural search depth must be a positive integer or None.')
+    if last_move is not None:
+        point = np.asarray(last_move)
+        if (point.shape != (2,) or not np.issubdtype(point.dtype, np.integer) or
+                np.any(point < 0) or np.any(point >= len(board)) or not board[tuple(point)]):
+            raise ValueError('Last move must be an occupied point.')
+        last_move = tuple(map(int, point))
+
+    deadline = float('inf') if time_limit is None else started + time_limit
+    batch_size = int(batch_size) if callable(getattr(model, 'predict_batch', None)) else 1
+    cancelled = cancel_event.is_set if cancel_event is not None else lambda: False
+    completed = 0
+    root_wdl = None
+    policy = np.zeros(board.size)
+    pass_required = False
+    rows = []
+    search = _PuctSearch(board, player, rules, last_move, model, exploration, max_tree_depth)
+    if not cancelled() and check_game_over_engine(board, rules) == -2:
+        legal = legal_move_mask(board, player, rules)
+        pass_required = not legal.any()
+        if not pass_required:
+            moves, tactic = _puct_tactics(board, player, rules, legal) if use_tactics else (None, None)
+            if moves is None:
+                moves = np.flatnonzero(legal)
+            if tactic in ('win_now', 'loss_next'):
+                root_wdl = (1.0, 0.0, 0.0) if tactic == 'win_now' else (0.0, 0.0, 1.0)
+                values = np.full(len(moves), root_wdl[0] - root_wdl[2])
+                policy[moves] = 1 / len(moves)
+                rows = _puct_rows(moves, len(board), policy[moves], np.zeros(len(moves), dtype=int), values,
+                                  0, 'rule_tactic', tactic, root_wdl, completed)
+            elif not cancelled() and time.perf_counter() < deadline:
+                weights, root_wdl = search.evaluate(board, player, legal, last_move)
+                priors = weights[moves]
+                if root_noise_fraction:
+                    noise = root_rng.dirichlet(np.full(len(moves), root_noise_alpha))
+                    priors = (1 - root_noise_fraction) * _normalized_priors(priors) + root_noise_fraction * noise
+                root = search.root
+                root.expand(moves, priors)
+
+                def snapshot():
+                    mean_value = root.value_sum / np.maximum(1, root.visits)
+                    values = np.where(root.visits > 0, mean_value, root_wdl[0] - root_wdl[2])
+                    source = 'neural_puct' if completed else 'neural_prior_only'
+                    return _puct_rows(moves, len(board), root.priors, root.visits, values, search.max_depth,
+                                      source, tactic, root_wdl, completed, root)
+
+                next_update = started + 0.20
+                while completed < simulations and not cancelled() and time.perf_counter() < deadline:
+                    batch = search.simulate(min(batch_size, simulations - completed), deadline, cancelled)
+                    if not batch:
+                        break
+                    completed += batch
+                    if progress_callback and completed < simulations and not cancelled():
+                        now = time.perf_counter()
+                        if next_update <= now < deadline:
+                            live = snapshot()
+                            progress_callback(live, search.max_depth, max_tree_depth or simulations,
+                                              live[0]['move'], False)
+                            next_update = now + 0.20
+                policy[moves] = _normalized_priors(root.visits) if completed else root.priors
+                rows = snapshot()
+            else:
+                x, y = np.divmod(moves, len(board))
+                center = (len(board) - 1) / 2
+                priors = _normalized_priors(1 / (1 + (x - center) ** 2 + (y - center) ** 2))
+                policy[moves] = priors
+                rows = _puct_rows(moves, len(board), priors, np.zeros(len(moves), dtype=int), np.zeros(len(moves)),
+                                  0, 'neural_timeout_fallback', tactic, None, completed)
+
+    was_cancelled = cancelled()
+    metadata = dict(completed_simulations=completed, simulations=simulations,
+                    cancelled=was_cancelled, elapsed=time.perf_counter() - started,
+                    depth=search.max_depth, max_tree_depth=max_tree_depth, forward_calls=search.forward_calls,
+                    predicted_positions=search.predicted_positions, batch_size=batch_size,
+                    root_wdl=root_wdl if not was_cancelled else None, pass_required=pass_required,
+                    policy=policy if not was_cancelled else np.zeros(board.size))
+    if stats is not None:
+        stats.update(metadata)
+    if was_cancelled:
+        rows = []
+    for row in rows:
+        row['elapsed'] = metadata['elapsed']
+    if progress_callback:
+        progress_callback(rows, search.max_depth, max_tree_depth or simulations, None, True)
+    return rows
 
 
 def evaluate_board_numpy(board, player):

@@ -8,3 +8,9 @@ brain_memory_v2.json*.tmp
 brain_memory_v3.json
 brain_memory_v3.json*.tmp
 match_report_*.md
+games/
+lesson-progress.json
+models/
+/desktop-search-settings.json*
+/practice-book.json*
+/match-session.json*

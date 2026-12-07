@@ -178,6 +178,17 @@ class EngineTests(unittest.TestCase):
             self.assertEqual(reply['move'], (6, 6))
             self.assertLess(reply['elapsed'], 0.5)
 
+    def test_opening_variety_chooses_only_among_joint_best_scores(self):
+        board = position([(7, 7)], [(8, 8)])
+        ranked = [engine._result((6, 7), 100, 1), engine._result((7, 8), 100, 1),
+                  engine._result((7, 6), 99, 1)]
+        with patch.object(engine.Search, "root", return_value=ranked), \
+             patch.object(engine.random, "choice", side_effect=lambda tied: tied[-1]) as choose:
+            moves = engine.get_alphago_analysis_live(board, 1, 1, diversity_mode=True,
+                                                     time_limit=None, use_cache=False)
+        self.assertEqual([r["move"] for r in choose.call_args.args[0]], [(6, 7), (7, 8)])
+        self.assertEqual(moves[0]["move"], (7, 8))
+
     def test_principal_variation_and_reusable_table(self):
         board = position([(7, 7), (6, 8)], [(8, 8), (7, 8)])
         table = {}
