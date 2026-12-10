@@ -578,6 +578,7 @@ class GameApp:
 
     def new_game(self, ai_color=None, mode=None, rules=None, adjudication=None, time_limit_ms=KEEP_TIME_LIMIT):
         self.worker.cancel()
+        self.view.advanced_menu = False
         self.view.model_menu = False
         self.view.search_menu = False
         if ai_color is not None:
@@ -1151,6 +1152,7 @@ class GameApp:
 
     def toggle_board_focus(self):
         self.view.board_focus = not self.view.board_focus
+        self.view.advanced_menu = False
         self.view.model_menu = False
         self.view.search_menu = False
         self.hover_move = None
@@ -1168,14 +1170,25 @@ class GameApp:
         if action == "board_focus" and self.workspace == "match":
             self.toggle_board_focus()
             return
+        if action == "advanced_menu":
+            self.view.model_menu = False
+            self.view.search_menu = False
+            self.view.advanced_menu = not self.view.advanced_menu
+            return
         if action == "model_picker":
+            self.view.advanced_menu = False
             self.view.search_menu = False
             self.view.model_menu = not self.view.model_menu
             return
         if action == "search_picker" and not self.timed_live:
+            self.view.advanced_menu = False
             self.view.model_menu = False
             self.view.search_menu = not self.view.search_menu
             return
+        if self.view.advanced_menu:
+            self.view.advanced_menu = False
+            if not (action.startswith("rules_") or action.startswith("level_") or action == "adjudication"):
+                return
         if self.view.search_menu:
             if action.startswith("search_"):
                 self.adjust_search(action)
@@ -1372,6 +1385,8 @@ class GameApp:
             if event.key == pygame.K_ESCAPE:
                 if self.pending_action is not None:
                     self.pending_action = None
+                elif self.view.advanced_menu:
+                    self.view.advanced_menu = False
                 elif self.view.model_menu:
                     self.view.model_menu = False
                 elif self.view.search_menu:
@@ -1387,7 +1402,7 @@ class GameApp:
             elif self.pending_action is not None:
                 if event.key == pygame.K_RETURN:
                     self.act("confirm")
-            elif self.view.model_menu or self.view.search_menu:
+            elif self.view.advanced_menu or self.view.model_menu or self.view.search_menu:
                 return
             elif event.key == pygame.K_BACKSPACE:
                 self.undo()
@@ -1421,6 +1436,9 @@ class GameApp:
                 if rect is not None and rect.collidepoint(event.pos):
                     self.act(action)
                     return
+            if self.view.advanced_menu:
+                self.view.advanced_menu = False
+                return
             if self.view.model_menu:
                 self.view.model_menu = False
                 return
@@ -1463,7 +1481,7 @@ class GameApp:
             self.update_index_history()
             if update["error"] and self.mode == "selfplay":
                 self.paused = True
-        if (self.pending_action is not None or self.resume_session is not None or self.view.model_menu or self.view.search_menu or self.workspace != "match" or
+        if (self.pending_action is not None or self.resume_session is not None or self.view.advanced_menu or self.view.model_menu or self.view.search_menu or self.workspace != "match" or
                 self.paused or not self.running):
             return
         if self.env.game_over:

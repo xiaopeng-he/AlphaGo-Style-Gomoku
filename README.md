@@ -1,14 +1,14 @@
-# 弈鉴 · 五子棋
+# 弈鉴 · 五子棋对弈与复盘
 
-**[下载 Windows 3.3.0 便携版（64 位 ZIP，约 1.02 GB）](https://github.com/xiaopeng-he/AlphaGo-Style-Gomoku/releases/download/v3.3.0/AlphaGoStyleGomoku-3.3.0-Windows-x64.zip)**
+**[下载 Windows 3.4.0 便携版（64 位 ZIP，约 1.02 GB）](https://github.com/xiaopeng-he/AlphaGo-Style-Gomoku/releases/download/v3.4.0/AlphaGoStyleGomoku-3.4.0-Windows-x64.zip)**
 
-适用于 Windows 10 和 Windows 11 的 x64 电脑。应用和模型随包提供，完整解压后即可离线对弈，无需安装 Python。[发行说明](https://github.com/xiaopeng-he/AlphaGo-Style-Gomoku/releases/tag/v3.3.0) · [SHA256SUMS.txt](https://github.com/xiaopeng-he/AlphaGo-Style-Gomoku/releases/download/v3.3.0/SHA256SUMS.txt)
+适用于 Windows 10 和 Windows 11 的 x64 电脑。应用和模型随包提供，完整解压后即可离线对弈，无需安装 Python。[发行说明](https://github.com/xiaopeng-he/AlphaGo-Style-Gomoku/releases/tag/v3.4.0) · [SHA256SUMS.txt](https://github.com/xiaopeng-he/AlphaGo-Style-Gomoku/releases/download/v3.4.0/SHA256SUMS.txt)
 
 1. 下载上方的 Windows ZIP，右键选择「全部解压缩」。
 2. 打开解压后的 `AlphaGoStyleGomoku` 文件夹，双击 `AlphaGoStyleGomoku.exe`。保留 EXE 旁边的 `_internal` 文件夹和其余发行文件。
-3. 在「对弈」页选择规则和执色，点击棋盘交点落子。下到一半可以关闭软件，下次点「继续上局」恢复普通无计时人机局。
+3. 在「对弈」页选择难度与执色即可落子；点右上「高级设置」可切换规则、思考时间、对弈模型与搜索调校。下到一半可以关闭软件，下次点「继续上局」恢复普通无计时人机局。
 
-![弈鉴 Windows 3.3.0 实际对弈界面](assets/overview.png)
+![弈鉴 Windows 3.4.0 实际对弈界面](assets/overview.png)
 
 ## 对弈、复盘和练习
 
@@ -37,7 +37,7 @@
 需要核对 ZIP 时，在下载目录运行下面的命令，并将输出与发行页的 `SHA256SUMS.txt` 对照。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\AlphaGoStyleGomoku-3.3.0-Windows-x64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\AlphaGoStyleGomoku-3.4.0-Windows-x64.zip'
 ```
 
 ## 开发与反馈

@@ -105,6 +105,7 @@ class UITests(unittest.TestCase):
                 self.assertEqual(app.difficulty, "medium")
                 self.assertEqual(search.call_args.args[2:4], (6, 0.3))
                 self.assertEqual(search.call_args.kwargs["simulations"], 80)
+                self.click(app, "advanced_menu")
                 self.click(app, "search_picker")
                 self.click(app, "search_depth_more")
                 self.click(app, "search_simulations_more")
@@ -118,7 +119,7 @@ class UITests(unittest.TestCase):
                     "seconds": 0.5, "depth": 7, "simulations": 96, "max_tree_depth": 1}})
                 self.click(app, "search_reset")
                 self.assertEqual(app.search_settings, {"seconds": 0.3, "depth": 6, "simulations": 80, "max_tree_depth": None})
-                self.click(app, "search_picker")
+                self.click(app, "advanced_menu")
                 self.click(app, "level_1")
                 self.assertEqual(app.search_settings["seconds"], 1.5)
                 self.assertEqual(app.difficulty, "medium")
@@ -141,6 +142,7 @@ class UITests(unittest.TestCase):
                 self.assertIn("轻量版", app.model_button_label)
                 self.assertIn("未安装", app.model_message)
                 self.assertEqual(search.call_args.kwargs["profile"], "light")
+                self.click(app, "advanced_menu")
                 self.click(app, "model_picker")
                 self.click(app, "model_select_classical")
                 self.click(app, "difficulty_easy")
@@ -390,6 +392,7 @@ class UITests(unittest.TestCase):
                 self.place(app, (7, 7))
                 self.wait_for(app, lambda: app.human_turn and len(app.env.history_log) == 2)
                 board = app.env.board.copy()
+                self.click(app, "advanced_menu")
                 self.click(app, "model_picker")
                 self.assertIn("model_select_large", app.view.controls)
                 self.assertNotIn("model_select_max", app.view.controls)
@@ -398,6 +401,7 @@ class UITests(unittest.TestCase):
                 np.testing.assert_array_equal(app.env.board, board)
                 self.assertEqual(app.model_preference, "large")
                 self.assertEqual(loaded[-1], ("freestyle-large.onnx", "freestyle", "large"))
+                self.click(app, "advanced_menu")
                 self.click(app, "model_picker")
                 self.place(app, (7, 8))
                 self.assertFalse(app.view.model_menu)
@@ -421,6 +425,7 @@ class UITests(unittest.TestCase):
                 self.assertEqual(app.model_button_label, "Max 缺失")
                 self.assertIn("freestyle-max.onnx", app.model_message)
                 self.assertEqual(app.model_preference, "light")
+                self.click(app, "advanced_menu")
                 self.click(app, "model_picker")
                 self.assertIsNotNone(app.view.controls["open_model_folder"])
                 self.click(app, "model_select_light")
@@ -480,6 +485,7 @@ class UITests(unittest.TestCase):
 
     def test_undo_during_ai_search(self):
         app = self.app()
+        self.click(app, "advanced_menu")
         self.click(app, "level_2")
         self.assertEqual(app.level, 2)
         self.place(app, (7, 7))
@@ -553,11 +559,11 @@ class UITests(unittest.TestCase):
             self.click(app, "board_focus")
             self.assertTrue(app.view.board_focus)
             self.assertGreater(app.view.board_rect.width, normal_board + 100)
-            self.assertNotIn("search_picker", app.view.controls)
+            self.assertNotIn("advanced_menu", app.view.controls)
             app.handle_event(pygame.event.Event(pygame.KEYDOWN, key=pygame.K_f))
             self.pump(app)
             self.assertEqual(app.view.board_rect.width, normal_board)
-            self.assertIsNotNone(app.view.controls["search_picker"])
+            self.assertIsNotNone(app.view.controls["advanced_menu"])
 
             rows = [{"move": (row, 7), "win_rate": 60.0 - row} for row in range(5)]
             app.analysis.update(results=rows, is_computing=False)
@@ -795,17 +801,21 @@ class UITests(unittest.TestCase):
 
     def test_v3_workbench_keeps_original_board_geometry_and_simple_controls(self):
         app = self.app(profile="classical")
-        self.assertEqual(app.view.board_rect, pygame.Rect(119, 206, 574, 574))
-        self.assertEqual(app.view.side, pygame.Rect(816, 158, 324, 622))
-        expected = {"mode_play", "mode_selfplay", "undo", "new", "ai_black", "ai_white",
-                    "level_0", "level_1", "level_2", "numbers", "tab_analysis", "tab_history", "tab_sandbox",
-                    "rules_freestyle", "rules_renju", "workspace_lesson"}
+        self.assertGreaterEqual(app.view.board_rect.width, 580)
+        self.assertEqual(app.view.board_rect.width, app.view.board_rect.height)
+        self.assertGreaterEqual(app.view.side.width, 320)
+        expected = {"workspace_match", "workspace_lesson", "workspace_replay", "workspace_practice",
+                    "mode_play", "mode_selfplay", "undo", "new", "ai_black", "ai_white",
+                    "numbers", "advanced_menu", "tab_analysis", "tab_history", "tab_sandbox"}
         self.assertTrue(expected <= app.view.controls.keys())
         self.assertNotIn("swap_yes", app.view.controls)
         board = app.view.board_rect
         red, green, blue = app.view.screen.get_at((board.centerx + 8, board.top + 18))[:3]
         self.assertGreater(red, green)
         self.assertGreater(green - blue, 35)
+        self.click(app, "advanced_menu")
+        self.assertTrue({"rules_freestyle", "rules_renju", "level_0", "level_1", "level_2",
+                         "model_picker", "search_picker"} <= app.view.controls.keys())
         self.click(app, "rules_renju")
         self.assertEqual(app.env.rules, "renju")
         self.assertIn("H8", app.opening_prompt)

@@ -11,7 +11,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "AlphaGoStyleGomoku"
-VERSION = "3.3.0"
+VERSION = "3.4.0"
 
 
 def file_sha256(path):
